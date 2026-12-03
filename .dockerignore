@@ -25,3 +25,6 @@ artifacts
 replit.md
 docker-compose*.yml
 update.sh
+
+# Source images scratch folder
+/images

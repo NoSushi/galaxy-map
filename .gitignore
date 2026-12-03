@@ -14,3 +14,6 @@ vite.config.ts.*
 *.backup-*
 *.pre-*
 *.tgz
+
+# Scratch folder for source images before they are processed into client/public/images
+/images/

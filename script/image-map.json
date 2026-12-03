@@ -1,0 +1,2602 @@
+[
+ {
+  "table": "fleets",
+  "id": "f1783787926909",
+  "name": "Columex Defense Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783790080903",
+  "name": "Dark Star Conquest Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788930763",
+  "name": "Eighth Mobile Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788751660",
+  "name": "Eigth Defense Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788796498",
+  "name": "Fifth Mobile Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788551348",
+  "name": "First Defense Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788433096",
+  "name": "First Expeditionary Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788599217",
+  "name": "Fourth Defense Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783787968690",
+  "name": "Fusillade of Axxila",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1776904605785",
+  "name": "I.S.S Tempest's Eye",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783791215766",
+  "name": "Imperial Forward Command",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1789983131854",
+  "name": "Lantillian Defense Armada",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783787883727",
+  "name": "Mirial Defense Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788095202",
+  "name": "Radama Void Patrol Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783787761844",
+  "name": "Raxus Defense Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788431501",
+  "name": "Second Expeditionary Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788897078",
+  "name": "Seventh Mobile Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788710229",
+  "name": "Sixth Defense Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788853861",
+  "name": "Sixth Mobile Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788027275",
+  "name": "The Ashen Verdict",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783787565849",
+  "name": "The Baltimore Ravens",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783787834585",
+  "name": "The Pale Moon Armada",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783787441233",
+  "name": "The Will of Ziost",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783787656488",
+  "name": "Third Imperial Assault Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788306306",
+  "name": "Velmor Defense Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "fleets",
+  "id": "f1783788325936",
+  "name": "Zeltros Defense Fleet",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0fqJTPv/Dreadnaught.png",
+  "to": "/images/markers/0da91c1ece6b.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773001899580",
+  "name": "???",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/23F52GRM/task-01kk7j84vref8bdbher5vp1zhw-1773001844-img-1-removebg-preview.png",
+  "to": "/images/markers/f277dafa6cf9.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772725320921",
+  "name": "Aargau",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/bg7Qh02L/Aargau-removebg-preview.png",
+  "to": "/images/markers/1c2c83ce4c02.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774176099804",
+  "name": "Abregado-rae",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/cKdFLJm4/Abregado-rae-eaw-removebg-preview.png",
+  "to": "/images/markers/3c916e77ac68.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772983539201",
+  "name": "Aeten II",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/j9cKfT3g/Aeten2-removebg-preview.png",
+  "to": "/images/markers/7e3148928167.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772997383073",
+  "name": "Agamar",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/vxmbP34j/Agamar-TOSVC-removebg-preview.png",
+  "to": "/images/markers/638e485f432d.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772808053375",
+  "name": "Ahch-To",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/hJqpmcfQ/Ahch-To-TLJTVD-removebg-preview.png",
+  "to": "/images/markers/bb88e60673bf.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773052332112",
+  "name": "Ajan Kloss",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/LzdjJmn0/Ajan-Kloss-TROS-GG-removebg-preview.png",
+  "to": "/images/markers/a9789a03b968.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773162482739",
+  "name": "Akiva",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/7tNK9TwP/task-01kkcbn5dbfkp9ejmk9vnfwvn6-1773162671-img-0-removebg-preview.png",
+  "to": "/images/markers/75c891989c54.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773656673526",
+  "name": "Akrit'tar",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/pvDKLddD/Planet08-SWR-removebg-preview.png",
+  "to": "/images/markers/aaa369761a08.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773760476597",
+  "name": "Alderaan",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/D2DJ8PD/Alderaan-removebg-preview.png",
+  "to": "/images/markers/54429250092f.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774276030808",
+  "name": "Alzoc III",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/LzmVhq6R/Alzoc-Planet-removebg-preview.png",
+  "to": "/images/markers/6727a70cd6af.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773314687082",
+  "name": "Ambria",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/gMsFtmN8/task-01kkgwrw92fp4rb115cv0xa5bs-1773314874-img-0-removebg-preview.png",
+  "to": "/images/markers/68898960751b.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773306112301",
+  "name": "Anaxes",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/FLhbry6p/Anaxes-TEA-removebg-preview.png",
+  "to": "/images/markers/cef6972a7b0e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774276326920",
+  "name": "Andelm IV",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/HTXR9K81/Andelm-IV-CCC-removebg-preview.png",
+  "to": "/images/markers/fbc675bd0126.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774262488668",
+  "name": "Ando",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Psn3dRTG/Ando-NEGAS-removebg-preview.png",
+  "to": "/images/markers/5902a7fab3ac.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772981402557",
+  "name": "Ansion",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/HLq649H5/Ansion-TEA-removebg-preview.png",
+  "to": "/images/markers/52415687f7db.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773144865219",
+  "name": "Anteevy",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/CpW4C2SF/Anteevy-DF-removebg-preview.png",
+  "to": "/images/markers/7ac32cb434df.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773250365055",
+  "name": "Anzat",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/1YPkw3cr/Anzat-NEGAS-removebg-preview.png",
+  "to": "/images/markers/c6a1c7659c89.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773136403410",
+  "name": "Aquaris",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/wh1ZzkyY/Aquaris-removebg-preview.png",
+  "to": "/images/markers/8e06fd4b13da.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774277155018",
+  "name": "Arbra",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/GvJ7LrjN/Arbra-TOSVC-removebg-preview.png",
+  "to": "/images/markers/e9e66b8eda69.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772809607863",
+  "name": "Ashas Ree",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/S41fqrNJ/Ashas-Ree.png",
+  "to": "/images/markers/51d7c3b019eb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774281391247",
+  "name": "Askaji",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zH5kMmXj/Askaj-NEGAS-removebg-preview.png",
+  "to": "/images/markers/59010abeea45.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774179528494",
+  "name": "Atzerri",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/5WkPWtt3/Atzerri-EAW-removebg-preview.png",
+  "to": "/images/markers/b788ab470867.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774182629058",
+  "name": "Bakura",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/gLJqtf08/Bakura-TEA-removebg-preview.png",
+  "to": "/images/markers/e0af4dfa4aed.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772742302874",
+  "name": "Balosar",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/hJ0dT4BY/Balosar-NEGAS-removebg-preview.png",
+  "to": "/images/markers/a1a3eec7bf9f.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772999109473",
+  "name": "Bandomeer",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/hFfDmRrQ/Bandomeer-removebg-preview.png",
+  "to": "/images/markers/c105bd4dee4a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773757256535",
+  "name": "Barab I",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/93q7RBvs/Barab-I-NEGAS-removebg-preview.png",
+  "to": "/images/markers/ccda2dad197c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774175254313",
+  "name": "Bardotta",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/PGz5zM9P/Bardotta-FDNP-removebg-preview.png",
+  "to": "/images/markers/a0297cb88c3e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774183688947",
+  "name": "Batuu",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Nd4gP5p3/Batuu-System-SWK-removebg-preview.png",
+  "to": "/images/markers/eb7e04ce2fd1.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774186837638",
+  "name": "Belsavis",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/fVwqGVs9/Belsavis-TOR-new-removebg-preview.png",
+  "to": "/images/markers/cded40e0b0a8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773759418170",
+  "name": "Berchest",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/fGN6vDFG/Planet02-SWR-removebg-preview-1.png",
+  "to": "/images/markers/66eb8ad2fffb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774285068299",
+  "name": "Bespin",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zWppJ3SV/Bespin-Eot-ECR-removebg-preview.png",
+  "to": "/images/markers/44a72246453a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774180376597",
+  "name": "Bestine IV",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/9HrW6WFL/Bestine-TEA-removebg-preview.png",
+  "to": "/images/markers/393f318e6994.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773315217125",
+  "name": "Bimmisaari",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zWFPPZX0/Planet13-SWR-removebg-preview-2.png",
+  "to": "/images/markers/aa95a39eaa20.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773146407212",
+  "name": "Bonadan",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/C5RSWcZG/Bonadan-TEA-removebg-preview.png",
+  "to": "/images/markers/0ba11ff411b5.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773060758121",
+  "name": "Boonta",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/CsvQwCQK/Ko-Vari-removebg-preview.png",
+  "to": "/images/markers/197becc5ccc0.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774259051436",
+  "name": "Bothawui",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/8FV5wnc/Bothawui-NEGAS-removebg-preview.png",
+  "to": "/images/markers/e47fb288475a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773739217071",
+  "name": "Boz Pity",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/99GrMrN8/Boz-Pity-TEA-removebg-preview.png",
+  "to": "/images/markers/ba9a0ad4319d.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773075449060",
+  "name": "Brentaal IV",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/HpFLVdTf/Brentaal-TEA-removebg-preview.png",
+  "to": "/images/markers/a730dcc7b820.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772711690695",
+  "name": "Byss",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/2RZQHHy/Byss-Eot-ECR-removebg-preview.png",
+  "to": "/images/markers/37ce19cf0f24.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773246665456",
+  "name": "Byss",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/pvDKLddD/Planet08-SWR-removebg-preview.png",
+  "to": "/images/markers/aaa369761a08.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773760319872",
+  "name": "Caamas",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/27zWQD1c/Caamas-removebg-preview.png",
+  "to": "/images/markers/2b43c418fae4.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773146670754",
+  "name": "Cantonica",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zV3s5gt4/task-01kkbwbvwyen9thndh0gpw4p0y-1773146633-img-1-removebg-preview.png",
+  "to": "/images/markers/990522dcc28a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773759174344",
+  "name": "Carida",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/bMxwgm34/Carida-Space-removebg-preview.png",
+  "to": "/images/markers/2993260a9689.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773758942356",
+  "name": "Castell",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/r2mYL1m6/task-01kky49b10frfsvbx4zhep8khm-1773758962-img-1-removebg-preview.png",
+  "to": "/images/markers/672515001586.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1785843904005",
+  "name": "Cathar",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/n86b9hG7/Planet02-SWR-removebg-preview.png",
+  "to": "/images/markers/66eb8ad2fffb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773762132802",
+  "name": "Cato Neimoidia",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/5XTZ9fRZ/Cato-Neimoidia-BTCG-removebg-preview.png",
+  "to": "/images/markers/bdd941f3b84c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774180672464",
+  "name": "Cerea",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Vp525YYX/Cerea-FDCR-removebg-preview.png",
+  "to": "/images/markers/408bc8782166.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773074048583",
+  "name": "Chad",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Xk5pCqYx/Chad-NEGAS-removebg-preview.png",
+  "to": "/images/markers/0fb942e79725.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774181473107",
+  "name": "Chalcedon",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Zpbb7YKK/Planet14-SWR-removebg-preview.png",
+  "to": "/images/markers/220d80f93ed2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773309026632",
+  "name": "Champala",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/20zZj0yv/Champala-NEGAS-removebg-preview.png",
+  "to": "/images/markers/2fff3b452aa3.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773760185628",
+  "name": "Chandrilla",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Psfk4fYM/Chandrila-Ao-RCR-removebg-preview.png",
+  "to": "/images/markers/f5fce17cc635.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773758761541",
+  "name": "Chazwa",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/7NK0G5RL/Planet19-SWR-removebg-preview.png",
+  "to": "/images/markers/719c6c6b1955.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1784040916983",
+  "name": "Cholganna",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/TDPdgypR/Cholganna-BTR-removebg-preview.png",
+  "to": "/images/markers/36c29ff4ff8b.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774267471067",
+  "name": "Christophis",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/HcnXsJr/Christophsis-removebg-preview.png",
+  "to": "/images/markers/d259f57fa376.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774279038107",
+  "name": "Clak'dor VII",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/wZn6GCt2/Clakdor-VII-removebg-preview.png",
+  "to": "/images/markers/3e800acdff40.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773760728351",
+  "name": "Commenor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/tP43KW6N/Commenor-FF88-removebg-preview.png",
+  "to": "/images/markers/58c415d6ec97.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773936743804",
+  "name": "Cona",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/C3yC9cQh/Cona-NEGAS-removebg-preview.png",
+  "to": "/images/markers/edc3b9e7b769.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773075086706",
+  "name": "Concord Dawn",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Fq0SjF2k/20260311-1739-Image-Generation-remix-01kkezn3tyf699n3mf2vhxz46w.png",
+  "to": "/images/markers/c50d0bd8d929.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772806634362",
+  "name": "Copero",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/7JjDPMLb/Copero.png",
+  "to": "/images/markers/52679ce1f892.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772741837402",
+  "name": "Corellia",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/84sYFvSc/Corellia-SOF-removebg-preview.png",
+  "to": "/images/markers/5737872b852e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773075260077",
+  "name": "Corsin",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/ds12jxtm/Planet01-SWR-removebg-preview-1.png",
+  "to": "/images/markers/b63eef609ba1.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772719469510",
+  "name": "Coruscant",
+  "field": "image",
+  "from": "https://cdn-www.swtor.com/sites/all/files/en/planets/coruscant/coruscant_03.jpg",
+  "to": "/images/planets/cc3131e0588f.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772719469510",
+  "name": "Coruscant",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/1Jvbt7Kf/9mmv3dogqijgbns5q0taqvdl36-e7518d6ac8ce53c24507176a4cdfb4c8.png",
+  "to": "/images/markers/6b323d9f5cb3.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774277289360",
+  "name": "Crait",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/7NZF0PRH/Crait-TLJVD-removebg-preview.png",
+  "to": "/images/markers/f1320818b04e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772742520789",
+  "name": "Csilla",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/4R05R6c7/Csilla-TEA-removebg-preview.png",
+  "to": "/images/markers/cffe29224c07.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774260674455",
+  "name": "Cularin",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/JRXhqPxr/Starwars-livingforce-swlfcularin-pic-Main-en-removebg-preview.png",
+  "to": "/images/markers/6b7687dc2607.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774276911630",
+  "name": "D'Qar",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d4vPVNKC/task-01kmdj8q0se4aa3vch5gpeh8j1-1774276934-img-1-removebg-preview.png",
+  "to": "/images/markers/0a7e7acfda11.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773065306700",
+  "name": "Dac",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/qL5Gz1jF/Dac-AORCR-removebg-preview.png",
+  "to": "/images/markers/ed0bd6d927d5.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774281985642",
+  "name": "Dagobah",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zVzyL0vC/task-01kmdq1q9kfdp8r0yv1j8za68s-1774281949-img-1-removebg-preview.png",
+  "to": "/images/markers/4196f527d6de.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772813071405",
+  "name": "Dantooine",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/LdLPvLyt/Dantooine.png",
+  "to": "/images/markers/a854ae4d813f.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773308935670",
+  "name": "Datar",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zWFPPZX0/Planet13-SWR-removebg-preview-2.png",
+  "to": "/images/markers/aa95a39eaa20.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773053684969",
+  "name": "Dathomir",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/rGf3nXLS/Dathomir-JFO-removebg-preview.png",
+  "to": "/images/markers/7df06b199991.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774284532304",
+  "name": "Delrakkin",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Y75vZQt2/Delrakkin1-removebg-preview.png",
+  "to": "/images/markers/43e2f48c8bdc.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774180164398",
+  "name": "Derra IV",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/qMvChsz5/Planet20-SWR-removebg-preview.png",
+  "to": "/images/markers/63763d373026.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773071755100",
+  "name": "Desevro",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/67F3F4V6/Desevro-removebg-preview.png",
+  "to": "/images/markers/6310e7e931d0.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774179117739",
+  "name": "Devaron",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/MyFqqgvQ/Devaron-SWFFfb-removebg-preview.png",
+  "to": "/images/markers/c4d5be846612.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772980973071",
+  "name": "Dorin",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/1G1b7TxG/Dorin.png",
+  "to": "/images/markers/b4649c21201e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772835693038",
+  "name": "Dosuun",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Mkc0xDJs/Dosunn-JA-removebg-preview.png",
+  "to": "/images/markers/d3c2dee4af24.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774259711253",
+  "name": "Dressel",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/k2cZ69m6/Dressel-NEGAS-removebg-preview.png",
+  "to": "/images/markers/957ab853437c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774268452014",
+  "name": "Drexel",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/GKG7j7w/20260323-1219-Image-Generation-remix-01kmda4tcve6z8p58pr7vn7z3b.png",
+  "to": "/images/markers/ec2287cbfeb8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772727288271",
+  "name": "Dromund Kaas",
+  "field": "image",
+  "from": "https://imgs.search.brave.com/KMaVamv8a3PIF-uVttpizpGtQ7oX_VeiXl6VA3DSJmY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzI5Lzcz/LzhmLzI5NzM4ZjYy/NTRiMTA2Mzg1Y2Qx/YjcyZjAyOGQ2NjYy/LmpwZw",
+  "to": "/images/planets/3379519bfb5f.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772727288271",
+  "name": "Dromund Kaas",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/67SysKYb/Dromund-Kaas.webp",
+  "to": "/images/markers/e7eefe58d294.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774262113542",
+  "name": "Druckenwell",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Ps6Z71Tf/Druckenwell-FF19-removebg-preview.png",
+  "to": "/images/markers/562c25cad538.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773751904198",
+  "name": "Eadu",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/fKCDbHz/Eadu-SWCT-removebg-preview.png",
+  "to": "/images/markers/e47aaf7b5e9d.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772811273059",
+  "name": "Elom",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/ZzVctmZm/Elom-Planet-NEGAS-removebg-preview.png",
+  "to": "/images/markers/62e40c7987b3.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774281515216",
+  "name": "Elrood",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/rKzmk5S6/Planet02-SWR-removebg-preview-2.png",
+  "to": "/images/markers/66eb8ad2fffb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772718888602",
+  "name": "Empress Teta",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/tM8KWrV2/20260305-1358-Image-Generation-remix-01kjz4mcy8f9cskz457a3d4w8r.png",
+  "to": "/images/markers/b720270a6919.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774182063276",
+  "name": "Endor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/fVK3kqKZ/Endor-FFGRebellion-removebg-preview.png",
+  "to": "/images/markers/6588988b8035.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772997839726",
+  "name": "Er'Kit",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/QjtdJGJg/Er-Kit-planet-removebg-preview.png",
+  "to": "/images/markers/b7aa537c33a2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774187434389",
+  "name": "Eriadu",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/8LGmr1y5/Eriadu-TEA-removebg-preview.png",
+  "to": "/images/markers/8ba534ef37a9.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774268535893",
+  "name": "Falleen",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/G3tcpPPF/Falleen-NEGAS-removebg-preview.png",
+  "to": "/images/markers/ad9a52c1ad65.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772997088651",
+  "name": "Fedje",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/C5mXFZCB/Planet13-SWR-removebg-preview.png",
+  "to": "/images/markers/aa95a39eaa20.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773071365988",
+  "name": "Felucia",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/cc9fR6Df/Felucia-SWCT-removebg-preview.png",
+  "to": "/images/markers/77047e39efee.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774182560154",
+  "name": "Fierre",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/4CczQC6/Firrerre-removebg-preview.png",
+  "to": "/images/markers/4b7273bdd847.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773242655025",
+  "name": "Florn",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Z6nyr84n/Florn-NEGAS-removebg-preview.png",
+  "to": "/images/markers/7a4e286f0855.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772811822302",
+  "name": "Florrum",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/x8dR1p5r/florrum.png",
+  "to": "/images/markers/713a766aa912.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773948146352",
+  "name": "Fondor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/tPm27RsW/Fondor-Eot-ECR-removebg-preview.png",
+  "to": "/images/markers/ad86ef59d4a2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772983203772",
+  "name": "Fornax",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/cKqsk6Sg/Planet21-Fornax-SWR-removebg-preview.png",
+  "to": "/images/markers/81e998878ba8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1784028642904",
+  "name": "Galantos",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/3mkY3jmv/Galantos-removebg-preview.png",
+  "to": "/images/markers/88a87535bbed.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773758008414",
+  "name": "Gamorr",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/qMx4Yz6t/Gamorr-TEA-removebg-preview.png",
+  "to": "/images/markers/05a9e6c7ab04.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773656561161",
+  "name": "Gand",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/fz27Y39m/Gand-NEGAS-removebg-preview.png",
+  "to": "/images/markers/110c9fd44f05.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773144725039",
+  "name": "Garos IV",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/qYw9kNGX/Garos-IV-FF19-removebg-preview.png",
+  "to": "/images/markers/8c57de977adb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772995471064",
+  "name": "Garqi",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/KzwzmYHx/Garqi-removebg-preview.png",
+  "to": "/images/markers/a2a0e96326ec.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773011060052",
+  "name": "Generis",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/WpsHbY3g/Planet11-SWR-removebg-preview.png",
+  "to": "/images/markers/8866675ff433.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774266608996",
+  "name": "Geonosis",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/YFxNwCfN/20260323-1146-Image-Generation-remix-01kmd872g2fxvrrbhtxqw887mf.png",
+  "to": "/images/markers/b145314b563c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772981156078",
+  "name": "Glee Anselm",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/tpZ4KRPM/Glee-Anselm-removebg-preview.png",
+  "to": "/images/markers/6cf260343c36.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773751078500",
+  "name": "Godsheart",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/gM4ML3Gx/task-01kkxwpdgqft7v759qxyx0950n-1773751009-img-1-removebg-preview.png",
+  "to": "/images/markers/452390649535.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773003569311",
+  "name": "Gravlex Med",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/TqTkp2Hs/Gravlex-Med-NEGAS-removebg-preview.png",
+  "to": "/images/markers/9d0ca37ca078.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773310933667",
+  "name": "Hapes Cluster",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/84nWMVX0/task-01kkgs8w0bebj8mvkmp3gsc06j-1773311180-img-1-removebg-preview.png",
+  "to": "/images/markers/e6a5410decd9.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773749562177",
+  "name": "Honoghr",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/jZqMhZbc/Honoghr-NEGAS-removebg-preview-1.png",
+  "to": "/images/markers/2255f457d25f.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773011240002",
+  "name": "Horuz",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/v4WTGXgf/task-01kkf00w6gfsbrrpbabk5h7t0m-1773251183-img-1-removebg-preview-1.png",
+  "to": "/images/markers/772606e0036d.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772794839469",
+  "name": "Hosnian Prime",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Mk5T6MxJ/Hos-removebg-preview.png",
+  "to": "/images/markers/88e72f6c8932.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774284959538",
+  "name": "Hoth",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/r2YbQxQL/Hoth-Ao-RCR-removebg-preview.png",
+  "to": "/images/markers/23ac9f87409b.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774265391301",
+  "name": "Hypori",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/ZzYDZ4Jd/Hypori-EAW-removebg-preview.png",
+  "to": "/images/markers/673f353dec2a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773244835169",
+  "name": "Iego",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/TBp2k0Ck/Iego-removebg-preview.png",
+  "to": "/images/markers/0ed407349b4c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774179726121",
+  "name": "Iktotch",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/svvDSxs2/task-01kmanpf0xf41sqe2zqnvjxpzb-1774179844-img-1-removebg-preview.png",
+  "to": "/images/markers/f26a420122ca.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772742881568",
+  "name": "Ilum",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Nn9s57mF/268-removebg-preview.png",
+  "to": "/images/markers/92f2552d8f11.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1783186183162",
+  "name": "Iokath",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/XfdWKPtY/Iokath-removebg-preview.png",
+  "to": "/images/markers/1f37a8d2cbd8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772812328467",
+  "name": "Iridonia",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/spXPwBh1/Iridonia-removebg-preview.png",
+  "to": "/images/markers/30c2f1c498ee.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773052027883",
+  "name": "Ithor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/kgryx7nT/Ithor-TEA-removebg-preview.png",
+  "to": "/images/markers/e82c0d772c8a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772742664039",
+  "name": "Ixigul",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/rfMB6fjp/93bb29091a657f3b80a609cbbb10d725-removebg-preview.png",
+  "to": "/images/markers/04d74333c21f.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1784029326399",
+  "name": "J't'p'tan",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/TqtMyNjZ/Planet-Of-Apostrophes-Wot-C-removebg-preview.png",
+  "to": "/images/markers/d78ad624764e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773247084744",
+  "name": "Jabiim",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Q7vTfnmS/Jabiim-Fo-C-removebg-preview.png",
+  "to": "/images/markers/7100d37cc287.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1783789368184",
+  "name": "Jagomir",
+  "field": "markerImage",
+  "from": "https://media.discordapp.net/attachments/797987111318847498/1525550678255210516/image.png?ex=6a53cb49&is=6a5279c9&hm=f104916527dfe56fdabadec03495293d27355228519e62bbb0b5ffe878172d68&=&format=webp&quality=lossless",
+  "to": "/images/markers/4f0febdcd926.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772794513312",
+  "name": "Jakku",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/vC98qhjz/Jakku-Poe-Dameron-Flight-Log-removebg-preview.png",
+  "to": "/images/markers/ded62932415e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772793599281",
+  "name": "Jedha",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/wjNfdKS/Jedha-SWCT-removebg-preview.png",
+  "to": "/images/markers/c67cddcfe83c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774278701227",
+  "name": "Kabal",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/QvJ42r2q/Planet03-SWR-removebg-preview.png",
+  "to": "/images/markers/ba4510aa60f0.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774277620664",
+  "name": "Kalarba",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/9kV2PRpc/Kalarba-removebg-preview.png",
+  "to": "/images/markers/2b87d9856df9.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772995859221",
+  "name": "Kalee",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/twDb9cnC/Kalee-TEA-removebg-preview.png",
+  "to": "/images/markers/bcdc8406cbd8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774263627385",
+  "name": "Kamino",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/5gh88Vf2/Kamino-SWCT-removebg-preview.png",
+  "to": "/images/markers/cf48155cd0d9.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773313872613",
+  "name": "Kashyyyk",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/LdGLNp69/Kashyyyk-FFGRebellion-removebg-preview.png",
+  "to": "/images/markers/12ddafc3985e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772838198696",
+  "name": "Kessel",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/rPBzncb/Kessel-SWCT-removebg-preview.png",
+  "to": "/images/markers/2aea5a12fc88.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772997189907",
+  "name": "Ketaris",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/0jmCXNCK/Planet04-SWR-removebg-preview.png",
+  "to": "/images/markers/f0d1df7821f0.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772795060748",
+  "name": "Khomm",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Kjy12MzP/Khomm-FF7-removebg-preview.png",
+  "to": "/images/markers/06a44b851ead.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774177262109",
+  "name": "Kiffu & Kiffex",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Psy9vMyq/Kiffex-SWCCG-removebg-preview.png",
+  "to": "/images/markers/e0a1eef9de72.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773309489194",
+  "name": "Kijimi",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/cKjHBchp/Kijimi-TROSTGG-removebg-preview.png",
+  "to": "/images/markers/777e60d2fd30.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774180604683",
+  "name": "Kinyen",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/ks8MLpd5/task-01kmapcsn7fjxsztrxyg60jx9t-1774180575-img-1-removebg-preview.png",
+  "to": "/images/markers/0f2ef6d294df.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774278309562",
+  "name": "Kira",
+  "field": "markerImage",
+  "from": "The Expansion Region",
+  "to": null
+ },
+ {
+  "table": "planets",
+  "id": "p1774279191650",
+  "name": "Kirdo III",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/PZZQs22H/Kirdo-III-NEGAS-removebg-preview.png",
+  "to": "/images/markers/224335decd2e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773656997019",
+  "name": "Klatooine",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Y4V498NH/Klatooine-Lo-NH-removebg-preview.png",
+  "to": "/images/markers/adc820463bae.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772726860940",
+  "name": "Korriban",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/4wmcb5Z6/Krayiss-II.png",
+  "to": "/images/markers/f8d6c42b50e1.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774261833197",
+  "name": "Kothlis",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/7JYgH2yr/Planet01-SWR-removebg-preview-3.png",
+  "to": "/images/markers/b63eef609ba1.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774264386203",
+  "name": "Kowak",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Jw3FCJS7/Kowak-FTL-removebg-preview.png",
+  "to": "/images/markers/309c0cc9beb2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772809204543",
+  "name": "Krayiss II",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/w1XHZwg/Krayiss-II.png",
+  "to": "/images/markers/fb1caaf61c29.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772981722985",
+  "name": "Kril'Dor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/hxYNKxnD/task-01kk6z3dctf5yvwb3fkdhazmfe-1772981711-img-0-removebg-preview.png",
+  "to": "/images/markers/a5b262bc7ac7.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773761096526",
+  "name": "Kuat",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zH53v1zr/Eaw-Kuat-removebg-preview.png",
+  "to": "/images/markers/db25cfe02cc4.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773229874342",
+  "name": "Lafra",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/8gnPTLzy/Planet01-SWR-removebg-preview-2.png",
+  "to": "/images/markers/b63eef609ba1.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773002561299",
+  "name": "Lah'mu",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zW27818S/Lahmu-full-SWCT-removebg-preview.png",
+  "to": "/images/markers/168283801a29.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774257079221",
+  "name": "Lannik",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/232jYNrs/Lannik-Planet-NEGAS-removebg-preview.png",
+  "to": "/images/markers/9854b9c2da6c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772793720826",
+  "name": "Lehon",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/FLdQ46rN/Rakata-Prime-TEA-removebg-preview.png",
+  "to": "/images/markers/51ae7104616d.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774274974603",
+  "name": "Llanic",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/FLrcy81W/20260323-1411-Image-Generation-remix-01kmdgg6y4ejnsthcj458zxmh6.png",
+  "to": "/images/markers/25b563901150.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773937837894",
+  "name": "Loronar",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/DHLSB9rY/Carosi-swrs-Photoroom.png",
+  "to": "/images/markers/9a20d8de4083.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773244511131",
+  "name": "Lothal",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d0VVQ5gG/Lothal-SM-removebg-preview.png",
+  "to": "/images/markers/b00265b9fdcb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772808191710",
+  "name": "Lwhekk",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/NdVDSD8b/Lwhekk-NEGAS-removebg-preview.png",
+  "to": "/images/markers/85ee0b6899a8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773241773863",
+  "name": "Makem Te",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/TqvrcV2h/Makem-Te-removebg-preview.png",
+  "to": "/images/markers/d104dc49ac47.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773146061926",
+  "name": "Malachor III & V",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/YFyq204F/Malachor-removebg-preview.png",
+  "to": "/images/markers/7638fd3cd276.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774181095460",
+  "name": "Malastare",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/dw1j8zyt/Malastare-TEA-removebg-preview.png",
+  "to": "/images/markers/3d6671b135e6.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773936896198",
+  "name": "Manaan",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/whJWdgqF/Manaan-sw-tor-removebg-preview.png",
+  "to": "/images/markers/2a1db8ce12d2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773074962168",
+  "name": "Mandalore",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/FLrTGxMC/Mandaloreplanet-removebg-preview.png",
+  "to": "/images/markers/35353d7bdc45.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774284807337",
+  "name": "Manpha",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/wrFs0jrk/Manpha-NEGAS-removebg-preview.png",
+  "to": "/images/markers/55d18310ce80.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773070517255",
+  "name": "Maridun",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Dfmtnt9m/Maridun-NEGAS-removebg-preview.png",
+  "to": "/images/markers/0fc8ca0d5fe6.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774285167122",
+  "name": "Mataou",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/GjL0wNY/Mataou-removebg-preview.png",
+  "to": "/images/markers/65cc35e4282a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1784028866697",
+  "name": "Metellos",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/0jN4jwZF/Metellos-removebg-preview.png",
+  "to": "/images/markers/c7235308c511.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773937306197",
+  "name": "Mimban",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/93CbJVwn/Mimban-removebg-preview.png",
+  "to": "/images/markers/dc8d98057ff6.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773163591567",
+  "name": "Mirial",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/C301CKFK/task-01kkccqkk0ejkryr84sycsbpjf-1773163775-img-0-removebg-preview.png",
+  "to": "/images/markers/03fab05b7e65.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772813648243",
+  "name": "Moltok",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/cSVwtPkB/Moltir.png",
+  "to": "/images/markers/220d80f93ed2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774262618201",
+  "name": "Mon Gazza",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/8kjrBN4/Mon-Gazza-Racer-Prima-removebg-preview.png",
+  "to": "/images/markers/a9ea9fa5fb6a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773308546120",
+  "name": "Mrisst",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/5XXZQWn3/Planet04-SWR-removebg-preview-2.png",
+  "to": "/images/markers/f0d1df7821f0.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774284138093",
+  "name": "Mustafar",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/dsN3RcFY/Mustafar-FFGRebellion-removebg-preview.png",
+  "to": "/images/markers/6202c06b4eed.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772996041531",
+  "name": "Muunilist",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/cqw0b3d/Muunilinst-removebg-preview.png",
+  "to": "/images/markers/352dd178e6a5.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772995272976",
+  "name": "Mygeeto",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/27vvzNQp/Mygeeto-TEA-removebg-preview.png",
+  "to": "/images/markers/229f7b302c82.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773136054647",
+  "name": "Myrkr",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/3mRvpN7H/myrkr.png",
+  "to": "/images/markers/c6abcf32d626.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772725183829",
+  "name": "N'Zoth",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/84QJ0YVc/Nzoth-TEA-removebg-preview.png",
+  "to": "/images/markers/08d1531e9b46.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774277999693",
+  "name": "Naboo",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/LzQ3XTct/Naboo-planet-removebg-preview.png",
+  "to": "/images/markers/a28b13b2edcf.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773740504551",
+  "name": "Nal Hutta & Nar Shaddaa",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/rRCcDd11/Nal-hutta-removebg-preview.png",
+  "to": "/images/markers/74eed538b88e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773742274023",
+  "name": "Nar Kreeta",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/KpjgBKkR/Nar-Kreeta-JA-removebg-preview.png",
+  "to": "/images/markers/961f4fd28127.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773232238771",
+  "name": "Neelgaimon",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/gb4RKyJ3/Planet09-SWR-removebg-preview.png",
+  "to": "/images/markers/dde45f512f7b.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773761242892",
+  "name": "Neimoidia",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zHQYT3gF/Neimoidia-NEGAS-removebg-preview.png",
+  "to": "/images/markers/4866c5e51040.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774269591671",
+  "name": "New Cov",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/v6b5Stkg/Planet20-SWR-removebg-preview-1.png",
+  "to": "/images/markers/63763d373026.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773664744726",
+  "name": "Norval II",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/5XXZQWn3/Planet04-SWR-removebg-preview-2.png",
+  "to": "/images/markers/f0d1df7821f0.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773137383389",
+  "name": "Obroa-skai",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/RTNRJ7ny/Obroa-Skai-removebg-preview.png",
+  "to": "/images/markers/33a7bf241261.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772726195784",
+  "name": "Ojom",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/KjPKLWYB/Ojom-removebg-preview.png",
+  "to": "/images/markers/5a1f5fc67a9a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774278598324",
+  "name": "Omwat",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/7HMgqLz/Omwat-FF56-removebg-preview.png",
+  "to": "/images/markers/f5450132c523.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773313543499",
+  "name": "Onderon & Dxun",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Z6vVfYfN/task-01kkgvfmvheavsdxtk9a7zy83s-1773313528-img-0-removebg-preview.png",
+  "to": "/images/markers/463fa29cda0a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774282654247",
+  "name": "Ord Gimmel",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/SDnpxWHP/task-01kmdqtvypf8was4hxq0shfvv1-1774282772-img-1-removebg-preview.png",
+  "to": "/images/markers/9aa920fe6583.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772984001744",
+  "name": "Ord Mantell",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/sdXj8WbV/Ord-Mantell-Eot-ECR-removebg-preview.png",
+  "to": "/images/markers/ab38e0d2f6aa.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772810411082",
+  "name": "Ord Radama",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/0y4MkJvr/Ord-Radama-removebg-preview.png",
+  "to": "/images/markers/34078f3386d7.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772813805875",
+  "name": "Ord Trasi",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/NgPwyYLy/Planet01-SWR-removebg-preview.png",
+  "to": "/images/markers/b63eef609ba1.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773073286654",
+  "name": "Ossus",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/LzcCntKP/task-01kk9pd7cvfzcrqfscz5jd6cwd-1773073282-img-1-removebg-preview.png",
+  "to": "/images/markers/be751914f1f9.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772814029090",
+  "name": "Palanhi",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/fznm7Qx5/Planet06-SWR-removebg-preview.png",
+  "to": "/images/markers/c01ae391fd32.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772814217872",
+  "name": "Pantolomin",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/d03s4xxQ/Pantolomin-removebg-preview.png",
+  "to": "/images/markers/514641defd21.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1783839482667",
+  "name": "Pantora",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Z6wYg9Kw/Pantora-SWCT-removebg-preview.png",
+  "to": "/images/markers/5721c016ecb4.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773937630978",
+  "name": "Pasaana",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/7NymrHmP/Pasaana-TROSGG-removebg-preview.png",
+  "to": "/images/markers/b77ec8fc05ba.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774278429820",
+  "name": "Pax",
+  "field": "markerImage",
+  "from": "The Expansion Region",
+  "to": null
+ },
+ {
+  "table": "planets",
+  "id": "p1773152284821",
+  "name": "Peragus II",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/sv2CPq9Z/task-01kkc2146jeg6t8af9m79h2gv8-1773152623-img-0-removebg-preview.png",
+  "to": "/images/markers/011f0cd145a5.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772834277436",
+  "name": "Peridea",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/RTdn29vw/Peridia.png",
+  "to": "/images/markers/8ef987a28e2f.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774284413983",
+  "name": "Polis Massa",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Fk0GCR5B/Polis-Massa-BFII-removebg-preview.png",
+  "to": "/images/markers/c2469bc1eb69.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772712001828",
+  "name": "Prakith",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/pvvMKtPm/Prakith-RPG-removebg-preview.png",
+  "to": "/images/markers/d951ef294659.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1789640549419",
+  "name": "Primus Goluud",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/60Qg9m9w/favpng-36efcc2860614cc944cbf444f87eada4.png",
+  "to": "/images/markers/a0151dce7591.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774264287153",
+  "name": "Pzob",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/CKMCn1PH/Planet13-SWR-removebg-preview-4.png",
+  "to": "/images/markers/aa95a39eaa20.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773061330362",
+  "name": "Querma",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/1GNv1Ls3/Quermia-NEGAS-removebg-preview.png",
+  "to": "/images/markers/1ccce7ada4f7.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774267377474",
+  "name": "Radnor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Y7vq2hhT/Radnor-removebg-preview.png",
+  "to": "/images/markers/c9c54b0e3201.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774183436470",
+  "name": "Rattatak",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/TB6fYjBp/Rattatak-Atlas-removebg-preview.png",
+  "to": "/images/markers/4f2fcfb987bc.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773242760550",
+  "name": "Raxus",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/gGtHY19/Raxus-removebg-preview.png",
+  "to": "/images/markers/cea008ba572e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772834879273",
+  "name": "Red Nebula",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/ccT41KZL/o1d73t6slln5b0c4q18ur50r97-a1e2ac79491f9767bca249a34920aa97.png",
+  "to": "/images/markers/1f97d57ea187.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772980313963",
+  "name": "Reecee",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/JS7nKh1/Reecee-FF11-removebg-preview.png",
+  "to": "/images/markers/b35ad324b951.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772741636946",
+  "name": "Rendili",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/SZRz06S/Rendili-SWCCG-removebg-preview.png",
+  "to": "/images/markers/7d4f098af8bf.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773071063608",
+  "name": "Rhen Var",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/W4jxtrDM/Rhen-Var.png",
+  "to": "/images/markers/353daa7f8bc8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774185436441",
+  "name": "Riflor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zT64wSJX/Riflor-FF134-removebg-preview.png",
+  "to": "/images/markers/ff6792a412f9.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774262825313",
+  "name": "Rishi",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/BVF3bSby/Rishi-SW-TOR-removebg-preview.png",
+  "to": "/images/markers/54880c43cc69.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774263240383",
+  "name": "Rishi Maze",
+  "field": "markerImage",
+  "from": "https://i.postimg.cc/JMkQ0BmM/20260323-1052-Image-Generation-simple-compose-01kmd55m0pf2xawb608s4abp3f.png",
+  "to": "/images/markers/9f653d1fbc4d.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773309773779",
+  "name": "Roche",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/jkS6jvrb/task-01kkgr1h2hfmysn3ncy8vsrnm6-1773309896-img-1-removebg-preview.png",
+  "to": "/images/markers/ac4b66ed0ff1.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774267597099",
+  "name": "Rodia",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/hRK7kVkv/Rodia-TEA-removebg-preview.png",
+  "to": "/images/markers/8511c25fae32.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774264449298",
+  "name": "Roon",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/4g1rbTNV/Roon-space-removebg-preview.png",
+  "to": "/images/markers/99696699738c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774276729915",
+  "name": "Rugosa",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/fz7Vh0Y9/Rugosa-removebg-preview.png",
+  "to": "/images/markers/f6a202359d02.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774284354531",
+  "name": "Rutan",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/LXmPyK5T/Rutan-FF56-removebg-preview.png",
+  "to": "/images/markers/3268f703ee78.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773163875312",
+  "name": "Ruuria",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/mrVc84NC/Planet06-SWR-removebg-preview-1.png",
+  "to": "/images/markers/c01ae391fd32.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773742992436",
+  "name": "Ruusan",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/2YZWqC6d/Ruusan-TEA-removebg-preview.png",
+  "to": "/images/markers/97d66bff6dbb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774264606385",
+  "name": "Ryloth",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/XN1Tnfj/Ryloth-Eot-ECR-removebg-preview.png",
+  "to": "/images/markers/4955b47016b5.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773743344816",
+  "name": "Sakiya",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Psc15m63/Sakiya-Lo-NH-removebg-preview.png",
+  "to": "/images/markers/2fd9f0ab68ac.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773499336919",
+  "name": "Saleucami",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/vFhGYjR/task-01kkpcmrrjeyerk7j64af7p438-1773499299-img-1-removebg-preview.png",
+  "to": "/images/markers/eae023db630e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773761798954",
+  "name": "Sarapin",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/JWbbLh1d/task-01kky6yq7xe21vd1cxkvy7bn99-1773761737-img-0-removebg-preview.png",
+  "to": "/images/markers/62079bb05f92.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773309685659",
+  "name": "Sarka",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/nqTjvdgC/Sarka-NEGAS-removebg-preview.png",
+  "to": "/images/markers/be5b8b234cb6.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772996612589",
+  "name": "Sartinaynian",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/GvJyCF3p/Bastion-FF-removebg-preview.png",
+  "to": "/images/markers/482dc0396372.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774263959514",
+  "name": "Scarif",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/9kcGQRmb/Scarif-SWCT-removebg-preview.png",
+  "to": "/images/markers/4d0d95fbdfce.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772833823112",
+  "name": "Seatos",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Vc5CdwSY/Seatos-Part-Three-removebg-preview.png",
+  "to": "/images/markers/03e9d4c8c139.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773241700497",
+  "name": "Sembla",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/tP2RDygM/Sembla-NEGAS-removebg-preview.png",
+  "to": "/images/markers/817d1008a3be.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772835061917",
+  "name": "Seoul 5",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/yctw3Y2t/87uncsblk3p0np8mqsh2uocdd1-0bcf55b55c91380c01bb8189ad487846.png",
+  "to": "/images/markers/c8b815f00fab.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773069241051",
+  "name": "Serenno",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Fpr0VCb/task-01kk9jkknrf3r9kbyyrwe9hyzr-1773069280-img-1-removebg-preview.png",
+  "to": "/images/markers/d226dc79f9cb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773057241889",
+  "name": "Sernpidal",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/v6nM8Mr0/Sernpidal-TEA-removebg-preview.png",
+  "to": "/images/markers/57acf851fccf.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774277039331",
+  "name": "Shadda-Bi Boran",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/TDBjscHv/Shaddabiboran-TEA-removebg-preview.png",
+  "to": "/images/markers/acfc8d4f6192.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773136766977",
+  "name": "Shili",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/yBKvt62c/Shili-NEGAS-removebg-preview.png",
+  "to": "/images/markers/eae124c612e8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774265991238",
+  "name": "Shimia",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/tMqhFrrh/Shimia-NEGAS-removebg-preview.png",
+  "to": "/images/markers/90ce11c13f22.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773757487348",
+  "name": "Shola",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/m5KWZDSX/Shola-planet-removebg-preview.png",
+  "to": "/images/markers/4e92d1bdd26a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773406781874",
+  "name": "Skako Minor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/8nvJ4Jj2/task-01kkkmc9bxfeaarj8s9sw8rbhq-1773406735-img-1-removebg-preview.png",
+  "to": "/images/markers/bbe77960b74b.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774279341944",
+  "name": "Sluis Van",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/4xs7nf3/Sluis-Van-FF56-removebg-preview.png",
+  "to": "/images/markers/8daacecafe8d.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773319028504",
+  "name": "Smuggler's Run",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/jkS6jvrb/task-01kkgr1h2hfmysn3ncy8vsrnm6-1773309896-img-1-removebg-preview.png",
+  "to": "/images/markers/ac4b66ed0ff1.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773499015266",
+  "name": "Sriluur",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zhst2XbS/Sriluur-Lo-NH-removebg-preview.png",
+  "to": "/images/markers/0d0399c0e2ef.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1789639991180",
+  "name": "Starswarm Cluster",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Jw6FRQ8b/Chat-GPT-Image-Sep-17-2026-11-29-37-AM.png",
+  "to": "/images/markers/393d392db8b1.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774282294408",
+  "name": "Sullust",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/wGm2Tvj/Sullust-Ao-R-removebg-preview.png",
+  "to": "/images/markers/c5c819e1cc73.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773752088042",
+  "name": "Syvris",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/v6pRNQgx/task-01kkxxvp2kferbg450wyv3z6ek-1773752232-img-0-removebg-preview.png",
+  "to": "/images/markers/23e9a0d43512.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773310619486",
+  "name": "Taanab",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/HLTvvhWP/Taanabatlas-removebg-preview.png",
+  "to": "/images/markers/d3e64fbd104c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774180880477",
+  "name": "Takodana",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/vCMNkGFr/Tak-removebg-preview.png",
+  "to": "/images/markers/f9f28d2a6b16.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773757600669",
+  "name": "Tammuz-An",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/x8P6QQgH/task-01kky33r26eakvjs6yg7zqnwgs-1773757749-img-0-removebg-preview.png",
+  "to": "/images/markers/0188fb6e462c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773055575400",
+  "name": "Tangrene",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/BVFbj33g/Planet02-SWR-removebg-preview.png",
+  "to": "/images/markers/66eb8ad2fffb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773135161603",
+  "name": "Taris",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/kgJCrDcz/Taris-TOR-removebg-preview.png",
+  "to": "/images/markers/c3c213ac4f0c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774264992039",
+  "name": "Tatooine",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/yFyWKhZ9/20260323-1122-Image-Generation-remix-01kmd6w3n5fmjbmm9e01e2cjmk.png",
+  "to": "/images/markers/96d4ccef4180.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773163438152",
+  "name": "Telos IV",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/8gnJ3k38/Telos-IV-removebg-preview.png",
+  "to": "/images/markers/80c330326cc4.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773153986914",
+  "name": "Terminus",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/nspvbR3Z/Terminus-removebg-preview.png",
+  "to": "/images/markers/9f1dc3713e21.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773751409342",
+  "name": "Teth",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/cSSR11Zf/Teth-TVE-removebg-preview.png",
+  "to": "/images/markers/df187f0264fd.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773739551669",
+  "name": "The Maw",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/KcJ0509W/Pngtree-cosmic-fire-red-ink-black-4657666.png",
+  "to": "/images/markers/f2105bc5dbc0.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772743419003",
+  "name": "The Red Twins",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/RGgYz6Vr/article-0-13-F459-A0000005-DC-193-634x422-removebg-preview.png",
+  "to": "/images/markers/391e0998b2bd.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773137661319",
+  "name": "Thisspias",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/sdxnfmzK/Thisspias-NEGAS-removebg-preview.png",
+  "to": "/images/markers/fbc20b21dab9.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772810150276",
+  "name": "Thule",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/rRckrVNN/Thule-removebg-preview.png",
+  "to": "/images/markers/2ae12c9e1db6.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774176941990",
+  "name": "Thyferra",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/yF00Sg42/task-01kmajmjn1f4m84r6rjq9a5465-1774176637-img-1-removebg-preview.png",
+  "to": "/images/markers/8471f4cd823a.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774283513157",
+  "name": "Tibrin",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/JjTbXZc0/Tibrin-NEGAS-removebg-preview.png",
+  "to": "/images/markers/3421c953b65e.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773243162494",
+  "name": "Toola",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/jvtLxDgp/Toola-NEGAS-removebg-preview.png",
+  "to": "/images/markers/5dfdb9a9ac13.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773163113740",
+  "name": "Toprawa",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/KcBhh2xs/Planet13-SWR-removebg-preview-1.png",
+  "to": "/images/markers/aa95a39eaa20.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773752335391",
+  "name": "Toydaria",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/mFgCGp9p/Toydaria-Lo-NH-removebg-preview.png",
+  "to": "/images/markers/aa70f79f30e8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773314391172",
+  "name": "Trandosha",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/sJbkC7w0/task-01kkgw5ap6e26v6kjkp2z59tms-1773314240-img-1-removebg-preview.png",
+  "to": "/images/markers/2d11b6e2b9dd.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774278905014",
+  "name": "Triton",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zTW8FYK8/Triton-TEA-removebg-preview.png",
+  "to": "/images/markers/72f2d7c7807d.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773073557322",
+  "name": "Trogan",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/TBwWCzhN/Planet05-SWR-removebg-preview.png",
+  "to": "/images/markers/b8f398f5abbc.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773241385747",
+  "name": "Troiken",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/5gkMGdg7/task-01kkepvp5pesttsmqnm8er4cv8-1773241521-img-1-removebg-preview.png",
+  "to": "/images/markers/7f6ccdf9196b.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773399929357",
+  "name": "Tund",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/235V0NqQ/Tund-TEA-removebg-preview.png",
+  "to": "/images/markers/395869458f04.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772713581956",
+  "name": "Tython",
+  "field": "image",
+  "from": "https://cdn-www.swtor.com/sites/all/files/en/planets/tython/tython_02.jpg",
+  "to": "/images/planets/498f88080f5b.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772713581956",
+  "name": "Tython",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Wv6xx6Xh/star-wars-the-old-republic-earth-tython-m-02j71-jedi-solari-irradiation-40843f2dcaae633243110933c062.png",
+  "to": "/images/markers/adc0df78f91b.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774263796900",
+  "name": "Ukio",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/svWcfMVD/Planet12-Ukio-SWR-removebg-preview.png",
+  "to": "/images/markers/d086d2d2171c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773314530796",
+  "name": "Umbara",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/TXNxqQj/Umbara-TVE-removebg-preview.png",
+  "to": "/images/markers/0357c12ec722.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774281738827",
+  "name": "Utapau",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/ntR254c/Utapau-Rot-S-removebg-preview.png",
+  "to": "/images/markers/6b48471c992f.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772743205128",
+  "name": "Utegetu Nebula",
+  "field": "markerImage",
+  "from": "https://www.pngall.com/wp-content/uploads/10/Nebula-PNG-Images-HD.png",
+  "to": "/images/markers/0bdd25a9cf60.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1783791049880",
+  "name": "Vaiken Spacedock",
+  "field": "markerImage",
+  "from": "https://media.discordapp.net/attachments/797987111318847498/1525554919220707438/image.png?ex=6a53cf3c&is=6a527dbc&hm=7a5d01fafcd46ad5832169cdc9cb112ae33a691826b3a3829a5c87ea629a7173&=&format=webp&quality=lossless",
+  "to": "/images/markers/8181ef2f27bd.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774260460559",
+  "name": "Vandor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Zj0b09S/Vandor-removebg-preview.png",
+  "to": "/images/markers/b9282e8f81dd.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773241992142",
+  "name": "Vanqor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/YB0JhKhb/Vanqor-NEGAS-removebg-preview.png",
+  "to": "/images/markers/2eeb61babaa0.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773744039712",
+  "name": "Varl",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/5X7MCNf1/Varl-Lo-NH-removebg-preview.png",
+  "to": "/images/markers/bf4d0ee13984.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773306847541",
+  "name": "Velusia",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/vCG8B4SL/Velusia-removebg-preview.png",
+  "to": "/images/markers/16a9883e48e3.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774261154013",
+  "name": "Vendaxa",
+  "field": "markerImage",
+  "from": "https://videos.openai.com/az/vg-assets/task_01kmd30gbtfacsrb4a9pg4v5ds%2F1774260916_img_1.webp?se=2026-03-26T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=cfbc986b-d2bc-4088-8b71-4f962129715b&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-22T12%3A15%3A02Z&ske=2026-03-29T12%3A20%3A02Z&sks=b&skv=2026-02-06&sig=VNFlT3WdUsFooRboXRxs7Jq/DJt9oyxb5C3TQCK9l0U%3D&ac=oaivgprodscus2",
+  "to": null
+ },
+ {
+  "table": "planets",
+  "id": "p1773052737056",
+  "name": "Vinsoth",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/RT7PmRH6/Vinsoth-NEGAS-removebg-preview.png",
+  "to": "/images/markers/cfb6a3945bfb.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772983773611",
+  "name": "Vortex",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/fdY8zq5W/Vortex-Ger-FF96-removebg-preview.png",
+  "to": "/images/markers/fadb2edc7037.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773142612849",
+  "name": "Vorzyd V",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/CpNCn7xw/Vorzyd-V-removebg-preview.png",
+  "to": "/images/markers/8b85063fc921.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1776762920150",
+  "name": "Voss",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/sJ57pMPy/Voss-TOR-new-removebg-preview.png",
+  "to": "/images/markers/1ccc291a08f2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772741475385",
+  "name": "Vulpter",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/3YM8q1dH/Vulpter-FF7-removebg-preview.png",
+  "to": "/images/markers/ee8ceede5ea2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773306471222",
+  "name": "Wakeelmui",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/s9GYmvFZ/Wakeelmui-SWCCG-removebg-preview.png",
+  "to": "/images/markers/7befa6779833.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773135302391",
+  "name": "Wayland",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Z1VnQSDQ/Wayland-eaw-removebg-preview.png",
+  "to": "/images/markers/1923e204bfe2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773249967626",
+  "name": "Wobani",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Y4mWK98T/Wobani.png",
+  "to": "/images/markers/c6c14adef1a7.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774282164227",
+  "name": "Woostri",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/PGKmdHTN/Planet05-SWR-removebg-preview-1.png",
+  "to": "/images/markers/b8f398f5abbc.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774278838700",
+  "name": "Xagobah",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/r2qXWPm8/Xagobah-removebg-preview.png",
+  "to": "/images/markers/2b1bfde1a0d3.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773249658709",
+  "name": "Xo",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/mrQmFCZw/task-01kkeyk4jkfbet7t4j1vne1q78-1773249618-img-1-removebg-preview-removebg-preview.png",
+  "to": "/images/markers/a8b42609acc7.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774201979675",
+  "name": "Yag'dhul",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Z12G52NC/Yag-Dhul-NEGAS-removebg-preview.png",
+  "to": "/images/markers/fedc95d67fe3.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772984377396",
+  "name": "Yaga Minor",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/0jmCXNCK/Planet04-SWR-removebg-preview.png",
+  "to": "/images/markers/f0d1df7821f0.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773140432791",
+  "name": "Yavin IV",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/hFYxTstP/Eaw-Yavin4-removebg-preview.png",
+  "to": "/images/markers/f61ae3bdf325.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773751285305",
+  "name": "Ylesia",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/MDMRRM4Z/Ylesia-Legends-of-the-Alliance-removebg-preview.png",
+  "to": "/images/markers/218108cbe56c.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772807801680",
+  "name": "Zakuul",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/RGB329GT/Zakuul-removebg-preview.png",
+  "to": "/images/markers/e515dda30a08.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773400572687",
+  "name": "Zebitrope IV",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/Y44r3WxH/Planet11-SWR-removebg-preview-1.png",
+  "to": "/images/markers/8866675ff433.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773311564869",
+  "name": "Zeltros",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/zHNyRCKP/Zeltros-NEGAS-removebg-preview.png",
+  "to": "/images/markers/5e7f7464ab97.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772729344729",
+  "name": "Ziost",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/WNnt198z/Ziost-TOR-destroyed-removebg-preview.png",
+  "to": "/images/markers/d9e8f89a2fb2.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1774270470276",
+  "name": "Zolan",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/snWRqhL/Zolan-removebg-preview-1.png",
+  "to": "/images/markers/bb028aa4f2f8.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1772795676738",
+  "name": "Zonama Sekot",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/LDGrY58d/Zonama-Sekot-TEA-removebg-preview.png",
+  "to": "/images/markers/fd1cd933f330.webp"
+ },
+ {
+  "table": "planets",
+  "id": "p1773145928610",
+  "name": "Zygerria",
+  "field": "markerImage",
+  "from": "https://i.ibb.co/xRwG46f/Zygerria.png",
+  "to": "/images/markers/50b84bddcff4.webp"
+ }
+]

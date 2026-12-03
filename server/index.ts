@@ -20,7 +20,7 @@ if (!sessionSecret && process.env.NODE_ENV === "production") {
 app.set("trust proxy", 1);
 const PgSession = connectPgSimple(session);
 app.use(session({
-  store: new PgSession({ pool: pool as any, tableName: "session", createTableIfMissing: true }),
+  store: new PgSession({ pool, tableName: "session", createTableIfMissing: true }),
   secret: sessionSecret || "dev-only-secret",
   resave: false,
   saveUninitialized: false,
