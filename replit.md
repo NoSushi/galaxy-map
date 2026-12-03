@@ -20,7 +20,7 @@ A full-stack interactive Star Wars galaxy map web app with a PostgreSQL-backed d
 - `client/src/components/GalaxyMap.tsx` - Main interactive map component
 - `client/src/components/Sidebar.tsx` - Detail/edit sidebar for all entities
 - `client/src/components/TopBar.tsx` - Navigation, filters, travel calculator, admin access
-- `client/public/galaxy-map.png` - Background galaxy image (5000x5000)
+- `client/public/galaxy-map.webp` - Background galaxy image (5000x5000)
 
 ## API Endpoints
 All prefixed with `/api`:
