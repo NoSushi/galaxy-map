@@ -141,7 +141,6 @@ export interface AuthUser {
   id: string;
   username: string;
   isAdmin: boolean;
-  password: string;
   canEditPlanets: boolean;
   canEditSectors: boolean;
   canEditLanes: boolean;

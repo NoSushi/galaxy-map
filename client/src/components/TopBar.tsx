@@ -311,7 +311,7 @@ export const TopBar = () => {
     setLoginError('');
     try {
       const user = await authApi.login(loginUsername, loginPassword);
-      setCurrentUser({ ...user, password: loginPassword });
+      setCurrentUser(user);
       setEditMode(true);
       setIsLoginDialogOpen(false);
       setLoginUsername('');
@@ -326,7 +326,7 @@ export const TopBar = () => {
   const loadAdminUsers = async () => {
     if (!currentUser?.isAdmin) return;
     try {
-      const users = await adminApi.getUsers(currentUser.username, currentUser.password);
+      const users = await adminApi.getUsers();
       setAdminUsers(users);
     } catch {}
   };
@@ -347,7 +347,7 @@ export const TopBar = () => {
   const handleCreateUser = async () => {
     if (!currentUser || !newUsername || !newPassword) { setAdminError('Username and password required.'); return; }
     try {
-      await adminApi.createUser(currentUser.username, currentUser.password, newUsername, newPassword, newPerms);
+      await adminApi.createUser(newUsername, newPassword, newPerms);
       setNewUsername(''); setNewPassword(''); setNewPerms(emptyPerms); setAdminError('');
       loadAdminUsers();
     } catch (err: any) {
@@ -364,7 +364,7 @@ export const TopBar = () => {
   const handleUpdateUserPerms = async () => {
     if (!currentUser || !editingUserId) return;
     try {
-      await adminApi.updateUserPermissions(currentUser.username, currentUser.password, editingUserId, editingUserPerms);
+      await adminApi.updateUserPermissions(editingUserId, editingUserPerms);
       setEditingUserId(null);
       setAdminError('');
       loadAdminUsers();
@@ -376,7 +376,7 @@ export const TopBar = () => {
   const handleDeleteUser = async (userId: string) => {
     if (!currentUser) return;
     try {
-      await adminApi.deleteUser(currentUser.username, currentUser.password, userId);
+      await adminApi.deleteUser(userId);
       loadAdminUsers();
     } catch (err: any) {
       setAdminError(err.message || 'Failed to delete user.');
@@ -389,8 +389,7 @@ export const TopBar = () => {
     if (!cpCurrentPassword || !cpNewPassword) { setCpError('All fields required.'); return; }
     if (cpNewPassword !== cpConfirmPassword) { setCpError('New passwords do not match.'); return; }
     try {
-      await authApi.changePassword(currentUser.username, cpCurrentPassword, cpNewPassword);
-      setCurrentUser({ ...currentUser, password: cpNewPassword });
+      await authApi.changePassword(cpCurrentPassword, cpNewPassword);
       setCpSuccess(true);
       setCpCurrentPassword(''); setCpNewPassword(''); setCpConfirmPassword('');
     } catch (err: any) {

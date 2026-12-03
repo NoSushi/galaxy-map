@@ -25,6 +25,10 @@ docker compose build
 echo "Restarting application..."
 docker compose up -d
 
+echo "Removing old images and stale build cache..."
+docker image prune -f
+docker builder prune -f --filter until=72h
+
 echo
 echo "Current container status:"
 docker compose ps

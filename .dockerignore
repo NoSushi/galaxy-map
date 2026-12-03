@@ -14,3 +14,14 @@ client/dist
 *.tgz
 
 npm-debug.log*
+
+# Replit / design-tool leftovers: not needed to build or run the app
+attached_assets
+artifacts
+.agents
+.canvas
+.replit
+.replitignore
+replit.md
+docker-compose*.yml
+update.sh

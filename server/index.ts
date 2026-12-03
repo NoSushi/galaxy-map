@@ -2,8 +2,7 @@ import express, { type Request, Response, NextFunction } from "express";
 import compression from "compression";
 import session from "express-session";
 import connectPgSimple from "connect-pg-simple";
-import { Pool, neonConfig } from "@neondatabase/serverless";
-import ws from "ws";
+import { pool } from "./db";
 import { registerRoutes } from "./routes";
 import { serveStatic } from "./static";
 import { createServer } from "http";
@@ -11,13 +10,18 @@ import { createServer } from "http";
 const app = express();
 const httpServer = createServer(app);
 
+const sessionSecret = process.env.SESSION_SECRET;
+if (!sessionSecret && process.env.NODE_ENV === "production") {
+  throw new Error("SESSION_SECRET must be set in production.");
+}
+
+// Trust the single reverse proxy (nginx) in front of the app so req.ip and
+// req.protocol reflect the real visitor.
 app.set("trust proxy", 1);
-neonConfig.webSocketConstructor = ws;
-const sessionPool = new Pool({ connectionString: process.env.CUSTOM_DATABASE_URL || process.env.DATABASE_URL });
 const PgSession = connectPgSimple(session);
 app.use(session({
-  store: new PgSession({ pool: sessionPool as any, tableName: "session", createTableIfMissing: true }),
-  secret: process.env.SESSION_SECRET || "dev-only-secret",
+  store: new PgSession({ pool: pool as any, tableName: "session", createTableIfMissing: true }),
+  secret: sessionSecret || "dev-only-secret",
   resave: false,
   saveUninitialized: false,
   cookie: {
@@ -34,22 +38,10 @@ app.use(session({
   },
 }));
 
-declare module "http" {
-  interface IncomingMessage {
-    rawBody: unknown;
-  }
-}
-
 app.use(compression());
 
-app.use(
-  express.json({
-    limit: "13mb",
-    verify: (req, _res, buf) => {
-      req.rawBody = buf;
-    },
-  }),
-);
+// Large enough for overlay image uploads (base64 data URLs up to 12 MB).
+app.use(express.json({ limit: "13mb" }));
 
 app.use(express.urlencoded({ extended: false }));
 
@@ -64,29 +56,14 @@ export function log(message: string, source = "express") {
   console.log(`${formattedTime} [${source}] ${message}`);
 }
 
+// Log one short line per API request. Response bodies are deliberately not
+// logged: they can be ~1 MB (the planet list) and include user data.
 app.use((req, res, next) => {
+  if (!req.path.startsWith("/api")) return next();
   const start = Date.now();
-  const path = req.path;
-  let capturedJsonResponse: Record<string, any> | undefined = undefined;
-
-  const originalResJson = res.json;
-  res.json = function (bodyJson, ...args) {
-    capturedJsonResponse = bodyJson;
-    return originalResJson.apply(res, [bodyJson, ...args]);
-  };
-
   res.on("finish", () => {
-    const duration = Date.now() - start;
-    if (path.startsWith("/api")) {
-      let logLine = `${req.method} ${path} ${res.statusCode} in ${duration}ms`;
-      if (capturedJsonResponse) {
-        logLine += ` :: ${JSON.stringify(capturedJsonResponse)}`;
-      }
-
-      log(logLine);
-    }
+    log(`${req.method} ${req.path} ${res.statusCode} in ${Date.now() - start}ms`);
   });
-
   next();
 });
 
@@ -131,4 +108,17 @@ app.use((req, res, next) => {
       log(`serving on port ${port}`);
     },
   );
+
+  // Stop cleanly on `docker stop` / redeploy: finish in-flight requests, close
+  // the DB pool, then exit (instead of being force-killed after 10 seconds).
+  for (const signal of ["SIGTERM", "SIGINT"] as const) {
+    process.once(signal, () => {
+      log(`${signal} received, shutting down`);
+      setTimeout(() => process.exit(0), 5000).unref();
+      httpServer.close(() => {
+        pool.end().finally(() => process.exit(0));
+      });
+      httpServer.closeIdleConnections();
+    });
+  }
 })();

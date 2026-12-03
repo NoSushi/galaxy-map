@@ -1,8 +1,13 @@
 import type { Express, Request, Response, NextFunction, RequestHandler } from "express";
-import { createServer, type Server } from "http";
+import { type Server } from "http";
+import rateLimit from "express-rate-limit";
 import { storage } from "./storage";
 import { hashPassword, verifyPassword } from "./auth";
 import { z } from "zod";
+import {
+  insertPlanetSchema, insertSectorSchema, insertLaneSchema, insertFleetSchema, insertFactionSchema,
+  type User,
+} from "@shared/schema";
 import { convertImageToWebP, ImageConversionError } from "./image-conversion";
 import { getRegionImportPreview, applyRegionImport } from "./region-import";
 import { getAppendixPreview, applyAppendixRegions } from "./appendix-import";
@@ -24,11 +29,78 @@ const settlementSchema = z.object({
 });
 const settlementsSchema = z.array(settlementSchema).max(50).nullable();
 
+// Request body schemas, derived from the database tables. Unknown keys are
+// stripped and wrong types are rejected with a 400 instead of a DB error.
+const planetCreateSchema = insertPlanetSchema.extend({ settlements: settlementsSchema.optional() });
+const planetPatchSchema = planetCreateSchema.omit({ id: true }).partial();
+const sectorPatchSchema = insertSectorSchema.omit({ id: true }).partial();
+const lanePatchSchema = insertLaneSchema.omit({ id: true }).partial();
+const fleetPatchSchema = insertFleetSchema.omit({ id: true }).partial();
+const factionPatchSchema = insertFactionSchema.omit({ id: true }).partial();
+
+// Integer columns; the map UI can produce fractional coordinates while dragging.
+const INTEGER_FIELDS = ["x", "y", "theatreX", "theatreY", "warzoneBattlesWon", "warzoneBattlesLost"];
+
+type Parsed<T> = { ok: true; data: T } | { ok: false; error: string };
+
+function parseBody<S extends z.ZodType>(schema: S, body: unknown): Parsed<z.infer<S>> {
+  let input = body;
+  if (body && typeof body === "object" && !Array.isArray(body)) {
+    const copy: Record<string, unknown> = { ...(body as Record<string, unknown>) };
+    for (const key of INTEGER_FIELDS) {
+      const value = copy[key];
+      if (typeof value === "number" && Number.isFinite(value)) copy[key] = Math.round(value);
+    }
+    input = copy;
+  }
+  const result = schema.safeParse(input);
+  if (result.success) return { ok: true, data: result.data };
+  const issue = result.error.issues[0];
+  const field = issue?.path.join(".");
+  return { ok: false, error: field ? `Invalid ${field}: ${issue.message}` : "Invalid request body" };
+}
+
+// Brute-force protection for password checks. Only failed attempts count, so
+// normal use is never throttled. Relies on nginx sending X-Forwarded-For.
+const passwordLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 10,
+  skipSuccessfulRequests: true,
+  standardHeaders: "draft-8",
+  legacyHeaders: false,
+  message: { error: "Too many attempts. Please try again in 15 minutes." },
+});
+
 declare module "express-session" {
   interface SessionData {
     userId?: string;
   }
 }
+
+function serializeUser(u: User) {
+  return {
+    id: u.id,
+    username: u.username,
+    isAdmin: u.isAdmin,
+    canEditPlanets: u.canEditPlanets,
+    canEditSectors: u.canEditSectors,
+    canEditLanes: u.canEditLanes,
+    canEditFleets: u.canEditFleets,
+    canManageFactions: u.canManageFactions,
+    canEditSettlements: u.canEditSettlements,
+    canEditWarzones: u.canEditWarzones,
+  };
+}
+
+/** Admin actions are authorised by the logged-in session, never by credentials in the request. */
+const requireAdmin: RequestHandler = async (req, res, next) => {
+  const userId = req.session?.userId;
+  const user = userId ? await storage.getUser(userId) : undefined;
+  if (!user) return res.status(401).json({ error: "Authentication required" });
+  if (!user.isAdmin) return res.status(403).json({ error: "Admin access required" });
+  res.locals.user = user;
+  next();
+};
 
 type Permission = "canEditPlanets" | "canEditSectors" | "canEditLanes" | "canEditFleets" | "canManageFactions" | "canEditSettlements" | "canEditWarzones";
 
@@ -86,12 +158,9 @@ export async function registerRoutes(
   });
 
   app.post("/api/planets", requireEditor("canEditPlanets"), async (req, res) => {
-    if (req.body.settlements !== undefined) {
-      const parsed = settlementsSchema.safeParse(req.body.settlements);
-      if (!parsed.success) return res.status(400).json({ error: "Invalid settlements payload" });
-      req.body.settlements = parsed.data;
-    }
-    const planet = await storage.createPlanet(req.body);
+    const parsed = parseBody(planetCreateSchema, req.body);
+    if (!parsed.ok) return res.status(400).json({ error: parsed.error });
+    const planet = await storage.createPlanet(parsed.data);
     res.status(201).json(planet);
   });
 
@@ -120,19 +189,17 @@ export async function registerRoutes(
       (user.canEditWarzones && warzoneToggleOnly) ||
       canEditWarzoneContent;
     if (!allowed) return res.status(403).json({ error: "Permission denied" });
-    if (body.settlements !== undefined) {
-      const parsed = settlementsSchema.safeParse(body.settlements);
-      if (!parsed.success) return res.status(400).json({ error: "Invalid settlements payload" });
-      body.settlements = parsed.data;
-    }
+    const parsed = parseBody(planetPatchSchema, body);
+    if (!parsed.ok) return res.status(400).json({ error: parsed.error });
+    const data = parsed.data;
     // Settlement administrators can persist nothing but the settlements field
     const patch = (user.isAdmin || user.canEditPlanets)
-      ? body
+      ? data
       : settlementsOnly
-        ? { settlements: body.settlements }
+        ? { settlements: data.settlements }
         : warzoneToggleOnly
-          ? { isWarzone: body.isWarzone }
-          : body;
+          ? { isWarzone: data.isWarzone }
+          : data;
     const planet = await storage.updatePlanet(String(req.params.id), patch);
     if (!planet) return res.status(404).json({ error: "Planet not found" });
     res.json(planet);
@@ -150,12 +217,16 @@ export async function registerRoutes(
   });
 
   app.post("/api/sectors", requireEditor("canEditSectors"), async (req, res) => {
-    const sector = await storage.createSector(req.body);
+    const parsed = parseBody(insertSectorSchema, req.body);
+    if (!parsed.ok) return res.status(400).json({ error: parsed.error });
+    const sector = await storage.createSector(parsed.data);
     res.status(201).json(sector);
   });
 
   app.patch("/api/sectors/:id", requireEditor("canEditSectors"), async (req, res) => {
-    const sector = await storage.updateSector(String(req.params.id), req.body);
+    const parsed = parseBody(sectorPatchSchema, req.body);
+    if (!parsed.ok) return res.status(400).json({ error: parsed.error });
+    const sector = await storage.updateSector(String(req.params.id), parsed.data);
     if (!sector) return res.status(404).json({ error: "Sector not found" });
     res.json(sector);
   });
@@ -172,12 +243,16 @@ export async function registerRoutes(
   });
 
   app.post("/api/lanes", requireEditor("canEditLanes"), async (req, res) => {
-    const lane = await storage.createLane(req.body);
+    const parsed = parseBody(insertLaneSchema, req.body);
+    if (!parsed.ok) return res.status(400).json({ error: parsed.error });
+    const lane = await storage.createLane(parsed.data);
     res.status(201).json(lane);
   });
 
   app.patch("/api/lanes/:id", requireEditor("canEditLanes"), async (req, res) => {
-    const lane = await storage.updateLane(String(req.params.id), req.body);
+    const parsed = parseBody(lanePatchSchema, req.body);
+    if (!parsed.ok) return res.status(400).json({ error: parsed.error });
+    const lane = await storage.updateLane(String(req.params.id), parsed.data);
     if (!lane) return res.status(404).json({ error: "Lane not found" });
     res.json(lane);
   });
@@ -197,15 +272,21 @@ export async function registerRoutes(
     const userId = req.session?.userId;
     const user = userId ? await storage.getUser(userId) : undefined;
     if (!user) return res.status(401).json({ error: "Authentication required" });
+    if (!user.isAdmin && !user.canEditFleets && !user.canEditWarzones) {
+      return res.status(403).json({ error: "Permission denied" });
+    }
+
+    const parsed = parseBody(insertFleetSchema, req.body);
+    if (!parsed.ok) return res.status(400).json({ error: parsed.error });
+    const body = parsed.data;
 
     if (!user.isAdmin && !user.canEditFleets) {
-      if (!user.canEditWarzones) return res.status(403).json({ error: "Permission denied" });
-      const theatre = req.body.warzonePlanetId
-        ? await storage.getPlanet(String(req.body.warzonePlanetId))
+      const theatre = body.warzonePlanetId
+        ? await storage.getPlanet(String(body.warzonePlanetId))
         : undefined;
       if (!theatre?.isWarzone) return res.status(403).json({ error: "A warzone theatre is required" });
       const fleet = await storage.createFleet({
-        ...req.body,
+        ...body,
         x: theatre.x,
         y: theatre.y,
         warzonePlanetId: theatre.id,
@@ -214,7 +295,7 @@ export async function registerRoutes(
       return res.status(201).json(fleet);
     }
 
-    const fleet = await storage.createFleet(req.body);
+    const fleet = await storage.createFleet(body);
     res.status(201).json(fleet);
   });
 
@@ -223,7 +304,9 @@ export async function registerRoutes(
     const user = userId ? await storage.getUser(userId) : undefined;
     if (!user) return res.status(401).json({ error: "Authentication required" });
 
-    let patch = req.body;
+    const parsed = parseBody(fleetPatchSchema, req.body);
+    if (!parsed.ok) return res.status(400).json({ error: parsed.error });
+    let patch: z.infer<typeof fleetPatchSchema> = parsed.data;
     if (!user.isAdmin && !user.canEditFleets) {
       const existing = await storage.getFleet(String(req.params.id));
       const theatreId = existing?.warzonePlanetId;
@@ -238,8 +321,8 @@ export async function registerRoutes(
       ];
       patch = Object.fromEntries(
         theatreFleetFields
-          .filter(key => Object.prototype.hasOwnProperty.call(req.body, key))
-          .map(key => [key, req.body[key]])
+          .filter(key => Object.prototype.hasOwnProperty.call(parsed.data, key))
+          .map(key => [key, (parsed.data as Record<string, unknown>)[key]])
       );
     }
 
@@ -272,8 +355,9 @@ export async function registerRoutes(
   });
 
   app.post("/api/factions", requireEditor("canManageFactions"), async (req, res) => {
-    const { name, color } = req.body;
-    if (!name) return res.status(400).json({ error: "Name required" });
+    const { name, color } = req.body ?? {};
+    if (typeof name !== "string" || !name.trim()) return res.status(400).json({ error: "Name required" });
+    if (color !== undefined && typeof color !== "string") return res.status(400).json({ error: "Invalid color" });
     const faction = await storage.createFaction({
       id: `f-${Date.now()}`,
       name,
@@ -283,7 +367,9 @@ export async function registerRoutes(
   });
 
   app.patch("/api/factions/:id", requireEditor("canManageFactions"), async (req, res) => {
-    const faction = await storage.updateFaction(String(req.params.id), req.body);
+    const parsed = parseBody(factionPatchSchema, req.body);
+    if (!parsed.ok) return res.status(400).json({ error: parsed.error });
+    const faction = await storage.updateFaction(String(req.params.id), parsed.data);
     if (!faction) return res.status(404).json({ error: "Faction not found" });
     res.json(faction);
   });
@@ -405,26 +491,20 @@ export async function registerRoutes(
   });
 
   // --- Auth ---
-  app.post("/api/auth/login", async (req, res) => {
-    const { username, password } = req.body;
-    if (!username || !password) return res.status(400).json({ error: "Username and password required" });
+  app.post("/api/auth/login", passwordLimiter, async (req, res) => {
+    const { username, password } = req.body ?? {};
+    if (typeof username !== "string" || typeof password !== "string" || !username || !password) {
+      return res.status(400).json({ error: "Username and password required" });
+    }
     const user = await storage.getUserByUsername(username);
     if (!user) return res.status(401).json({ error: "Invalid credentials" });
     const valid = await verifyPassword(password, user.passwordHash);
     if (!valid) return res.status(401).json({ error: "Invalid credentials" });
+    // New session ID on login, so a pre-login session ID can't be reused.
+    await new Promise<void>((resolve, reject) =>
+      req.session.regenerate(err => (err ? reject(err) : resolve())));
     req.session.userId = user.id;
-    res.json({
-      id: user.id,
-      username: user.username,
-      isAdmin: user.isAdmin,
-      canEditPlanets: user.canEditPlanets,
-      canEditSectors: user.canEditSectors,
-      canEditLanes: user.canEditLanes,
-      canEditFleets: user.canEditFleets,
-      canManageFactions: user.canManageFactions,
-      canEditSettlements: user.canEditSettlements,
-      canEditWarzones: user.canEditWarzones,
-    });
+    res.json(serializeUser(user));
   });
 
   app.post("/api/auth/logout", (req, res) => {
@@ -439,27 +519,18 @@ export async function registerRoutes(
     if (!userId) return res.status(401).json({ error: "Not authenticated" });
     const user = await storage.getUser(userId);
     if (!user) return res.status(401).json({ error: "Not authenticated" });
-    res.json({
-      id: user.id,
-      username: user.username,
-      isAdmin: user.isAdmin,
-      canEditPlanets: user.canEditPlanets,
-      canEditSectors: user.canEditSectors,
-      canEditLanes: user.canEditLanes,
-      canEditFleets: user.canEditFleets,
-      canManageFactions: user.canManageFactions,
-      canEditSettlements: user.canEditSettlements,
-      canEditWarzones: user.canEditWarzones,
-    });
+    res.json(serializeUser(user));
   });
 
-  app.post("/api/auth/change-password", async (req, res) => {
-    const { username, currentPassword, newPassword } = req.body;
-    if (!username || !currentPassword || !newPassword) {
+  // Changes the password of the logged-in user (never another account).
+  app.post("/api/auth/change-password", passwordLimiter, async (req, res) => {
+    const userId = req.session?.userId;
+    const user = userId ? await storage.getUser(userId) : undefined;
+    if (!user) return res.status(401).json({ error: "Authentication required" });
+    const { currentPassword, newPassword } = req.body ?? {};
+    if (typeof currentPassword !== "string" || typeof newPassword !== "string" || !currentPassword || !newPassword) {
       return res.status(400).json({ error: "All fields required" });
     }
-    const user = await storage.getUserByUsername(username);
-    if (!user) return res.status(404).json({ error: "User not found" });
     const valid = await verifyPassword(currentPassword, user.passwordHash);
     if (!valid) return res.status(401).json({ error: "Current password incorrect" });
     const newHash = await hashPassword(newPassword);
@@ -467,39 +538,30 @@ export async function registerRoutes(
     res.json({ success: true });
   });
 
-  // --- Admin: User management ---
-  function serializeUser(u: any) {
-    return {
-      id: u.id,
-      username: u.username,
-      isAdmin: u.isAdmin,
-      canEditPlanets: u.canEditPlanets,
-      canEditSectors: u.canEditSectors,
-      canEditLanes: u.canEditLanes,
-      canEditFleets: u.canEditFleets,
-      canManageFactions: u.canManageFactions,
-      canEditSettlements: u.canEditSettlements,
-      canEditWarzones: u.canEditWarzones,
-    };
+  // --- Admin: User management (session-authenticated) ---
+  const permissionKeys = [
+    "isAdmin", "canEditPlanets", "canEditSectors", "canEditLanes", "canEditFleets",
+    "canManageFactions", "canEditSettlements", "canEditWarzones",
+  ] as const;
+
+  function pickPermissions(body: Record<string, unknown>) {
+    const perms: Partial<Record<(typeof permissionKeys)[number], boolean>> = {};
+    for (const key of permissionKeys) {
+      if (typeof body?.[key] === "boolean") perms[key] = body[key] as boolean;
+    }
+    return perms;
   }
 
-  app.get("/api/admin/users", async (req, res) => {
-    const { username, password } = req.query as { username: string, password: string };
-    const admin = await storage.getUserByUsername(username);
-    if (!admin || !admin.isAdmin) return res.status(403).json({ error: "Admin access required" });
-    const valid = await verifyPassword(password, admin.passwordHash);
-    if (!valid) return res.status(403).json({ error: "Admin access required" });
+  app.get("/api/admin/users", requireAdmin, async (_req, res) => {
     const allUsers = await storage.getAllUsers();
     res.json(allUsers.map(serializeUser));
   });
 
-  app.post("/api/admin/users", async (req, res) => {
-    const { adminUsername, adminPassword, username, password, isAdmin, canEditPlanets, canEditSectors, canEditLanes, canEditFleets, canManageFactions, canEditSettlements, canEditWarzones } = req.body;
-    const admin = await storage.getUserByUsername(adminUsername);
-    if (!admin || !admin.isAdmin) return res.status(403).json({ error: "Admin access required" });
-    const valid = await verifyPassword(adminPassword, admin.passwordHash);
-    if (!valid) return res.status(403).json({ error: "Admin access required" });
-    if (!username || !password) return res.status(400).json({ error: "Username and password required" });
+  app.post("/api/admin/users", requireAdmin, async (req, res) => {
+    const { username, password } = req.body ?? {};
+    if (typeof username !== "string" || typeof password !== "string" || !username.trim() || !password) {
+      return res.status(400).json({ error: "Username and password required" });
+    }
     const existing = await storage.getUserByUsername(username);
     if (existing) return res.status(409).json({ error: "Username already exists" });
     const hash = await hashPassword(password);
@@ -507,35 +569,32 @@ export async function registerRoutes(
       id: `u-${Date.now()}`,
       username,
       passwordHash: hash,
-      isAdmin: isAdmin || false,
-      canEditPlanets: canEditPlanets || false,
-      canEditSectors: canEditSectors || false,
-      canEditLanes: canEditLanes || false,
-      canEditFleets: canEditFleets || false,
-      canManageFactions: canManageFactions || false,
-      canEditSettlements: canEditSettlements || false,
-      canEditWarzones: canEditWarzones || false,
+      isAdmin: false,
+      canEditPlanets: false,
+      canEditSectors: false,
+      canEditLanes: false,
+      canEditFleets: false,
+      canManageFactions: false,
+      canEditSettlements: false,
+      canEditWarzones: false,
+      ...pickPermissions(req.body),
     });
     res.status(201).json(serializeUser(user));
   });
 
-  app.patch("/api/admin/users/:id", async (req, res) => {
-    const { adminUsername, adminPassword, isAdmin, canEditPlanets, canEditSectors, canEditLanes, canEditFleets, canManageFactions, canEditSettlements, canEditWarzones } = req.body;
-    const admin = await storage.getUserByUsername(adminUsername);
-    if (!admin || !admin.isAdmin) return res.status(403).json({ error: "Admin access required" });
-    const valid = await verifyPassword(adminPassword, admin.passwordHash);
-    if (!valid) return res.status(403).json({ error: "Admin access required" });
-    const user = await storage.updateUser(String(req.params.id), { isAdmin, canEditPlanets, canEditSectors, canEditLanes, canEditFleets, canManageFactions, canEditSettlements, canEditWarzones });
+  app.patch("/api/admin/users/:id", requireAdmin, async (req, res) => {
+    const perms = pickPermissions(req.body);
+    const admin = res.locals.user as User;
+    if (String(req.params.id) === admin.id && perms.isAdmin === false) {
+      return res.status(400).json({ error: "You cannot remove your own admin access" });
+    }
+    const user = await storage.updateUser(String(req.params.id), perms);
     if (!user) return res.status(404).json({ error: "User not found" });
     res.json(serializeUser(user));
   });
 
-  app.delete("/api/admin/users/:id", async (req, res) => {
-    const { adminUsername, adminPassword } = req.body;
-    const admin = await storage.getUserByUsername(adminUsername);
-    if (!admin || !admin.isAdmin) return res.status(403).json({ error: "Admin access required" });
-    const valid = await verifyPassword(adminPassword, admin.passwordHash);
-    if (!valid) return res.status(403).json({ error: "Admin access required" });
+  app.delete("/api/admin/users/:id", requireAdmin, async (req, res) => {
+    const admin = res.locals.user as User;
     if (String(req.params.id) === admin.id) return res.status(400).json({ error: "Cannot delete your own account" });
     await storage.deleteUser(String(req.params.id));
     res.status(204).send();

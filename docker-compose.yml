@@ -3,7 +3,14 @@ services:
     build: .
     container_name: galaxymap
     restart: unless-stopped
+    # Only reachable from the host itself; nginx proxies public HTTPS traffic
+    # to it. Docker bypasses ufw, so never publish this on 0.0.0.0.
     ports:
-      - "5000:5000"
+      - "127.0.0.1:5000:5000"
     env_file:
       - .env
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

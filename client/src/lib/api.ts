@@ -211,8 +211,8 @@ export const overlayApi = {
 export const authApi = {
   login: async (username: string, password: string) =>
     api('/api/auth/login', { method: 'POST', body: JSON.stringify({ username, password }) }),
-  changePassword: async (username: string, currentPassword: string, newPassword: string) =>
-    api('/api/auth/change-password', { method: 'POST', body: JSON.stringify({ username, currentPassword, newPassword }) }),
+  changePassword: async (currentPassword: string, newPassword: string) =>
+    api('/api/auth/change-password', { method: 'POST', body: JSON.stringify({ currentPassword, newPassword }) }),
 };
 
 export interface UserPermissions {
@@ -226,13 +226,13 @@ export interface UserPermissions {
   canEditWarzones: boolean;
 }
 
+// Admin endpoints are authorised by the logged-in session cookie.
 export const adminApi = {
-  getUsers: async (username: string, password: string) =>
-    api(`/api/admin/users?username=${encodeURIComponent(username)}&password=${encodeURIComponent(password)}`),
-  createUser: async (adminUsername: string, adminPassword: string, username: string, password: string, perms: UserPermissions) =>
-    api('/api/admin/users', { method: 'POST', body: JSON.stringify({ adminUsername, adminPassword, username, password, ...perms }) }),
-  updateUserPermissions: async (adminUsername: string, adminPassword: string, userId: string, perms: UserPermissions) =>
-    api(`/api/admin/users/${userId}`, { method: 'PATCH', body: JSON.stringify({ adminUsername, adminPassword, ...perms }) }),
-  deleteUser: async (adminUsername: string, adminPassword: string, userId: string) =>
-    api(`/api/admin/users/${userId}`, { method: 'DELETE', body: JSON.stringify({ adminUsername, adminPassword }) }),
+  getUsers: async () => api('/api/admin/users'),
+  createUser: async (username: string, password: string, perms: UserPermissions) =>
+    api('/api/admin/users', { method: 'POST', body: JSON.stringify({ username, password, ...perms }) }),
+  updateUserPermissions: async (userId: string, perms: UserPermissions) =>
+    api(`/api/admin/users/${userId}`, { method: 'PATCH', body: JSON.stringify(perms) }),
+  deleteUser: async (userId: string) =>
+    api(`/api/admin/users/${userId}`, { method: 'DELETE' }),
 };
