@@ -15,16 +15,10 @@ client/dist
 
 npm-debug.log*
 
-# Replit / design-tool leftovers: not needed to build or run the app
-attached_assets
-artifacts
-.agents
-.canvas
-.replit
-.replitignore
-replit.md
+# Deployment files not needed inside the image
 docker-compose*.yml
 update.sh
 
 # Source images scratch folder
 /images
+/uploads

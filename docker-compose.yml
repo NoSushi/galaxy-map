@@ -9,6 +9,9 @@ services:
       - "127.0.0.1:5000:5000"
     env_file:
       - .env
+    # Editor image uploads live on the host so they survive rebuilds.
+    volumes:
+      - ./uploads:/app/uploads
     logging:
       driver: json-file
       options:

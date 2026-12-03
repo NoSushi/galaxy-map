@@ -26,14 +26,10 @@ app.use(session({
   saveUninitialized: false,
   cookie: {
     httpOnly: true,
-    // On Replit the preview runs the app in a cross-site iframe, so the
-    // cookie must be SameSite=None + Secure or browsers drop it. On external
-    // hosting the site is visited directly (same-site), where Lax is correct
-    // and works even if the host's proxy doesn't forward the https protocol
-    // (SameSite=None REQUIRES the Secure flag, which "auto" only sets when
-    // the proxy forwards X-Forwarded-Proto: https).
+    // The site is visited directly behind nginx, so Lax is right. "auto" sets
+    // the Secure flag whenever nginx reports the request came over HTTPS.
     secure: "auto",
-    sameSite: process.env.REPL_ID ? "none" : "lax",
+    sameSite: "lax",
     maxAge: 1000 * 60 * 60 * 24 * 7, // 7 days
   },
 }));

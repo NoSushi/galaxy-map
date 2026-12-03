@@ -1195,7 +1195,7 @@ export const GalaxyMap = () => {
 
   return (
     <div ref={mapContainerRef} className="w-full h-full overflow-hidden relative" onClick={handleMapClick}
-         style={{ background: '#020408', backgroundImage: `url('/starfield-bg.png')`, backgroundSize: '512px 512px', backgroundRepeat: 'repeat' }}>
+         style={{ background: '#020408', backgroundImage: `url('/starfield-bg.webp')`, backgroundSize: '512px 512px', backgroundRepeat: 'repeat' }}>
 
       {/* Targeting animation overlay */}
       {overlayTarget && overlayScreenPos && (

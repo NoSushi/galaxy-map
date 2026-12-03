@@ -166,6 +166,7 @@ function mapPlanetPatchToApi(patch: Partial<Planet>): any {
 
 export const planetApi = {
   getAll: async (): Promise<Planet[]> => (await api('/api/planets')).map(mapPlanetFromApi),
+  get: async (id: string): Promise<Planet> => mapPlanetFromApi(await api(`/api/planets/${encodeURIComponent(id)}`)),
   create: async (p: Planet): Promise<Planet> => mapPlanetFromApi(await api('/api/planets', { method: 'POST', body: JSON.stringify(mapPlanetToApi(p)) })),
   update: async (id: string, patch: Partial<Planet>): Promise<Planet> => mapPlanetFromApi(await api(`/api/planets/${id}`, { method: 'PATCH', body: JSON.stringify(mapPlanetPatchToApi(patch)) })),
   delete: async (id: string): Promise<void> => { await api(`/api/planets/${id}`, { method: 'DELETE' }); },
@@ -206,6 +207,26 @@ export const overlayApi = {
   update: async (overlay: MapOverlay): Promise<MapOverlay> =>
     await api(`/api/overlays/${overlay.id}`, { method: 'PATCH', body: JSON.stringify(overlay) }),
   delete: async (id: string): Promise<void> => { await api(`/api/overlays/${id}`, { method: 'DELETE' }); },
+};
+
+export type UploadKind = 'marker' | 'planet';
+
+function readAsDataUrl(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result));
+    reader.onerror = () => reject(new Error('Could not read the file'));
+    reader.readAsDataURL(file);
+  });
+}
+
+// Stores an image on this server and returns its URL (e.g. /uploads/markers/<hash>.webp).
+export const uploadApi = {
+  upload: async (kind: UploadKind, file: File): Promise<string> => {
+    const imageData = await readAsDataUrl(file);
+    const { url } = await api('/api/uploads', { method: 'POST', body: JSON.stringify({ kind, imageData }) });
+    return url;
+  },
 };
 
 export const authApi = {

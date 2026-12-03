@@ -10,6 +10,7 @@ import { Switch } from './ui/switch';
 import { Checkbox } from './ui/checkbox';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { toast } from '@/hooks/use-toast';
+import { ImageUploadButton } from './ImageUploadButton';
 
 function TheatreButton({ planetId, variant = "inline" }: { planetId: string; variant?: "inline" | "panel" }) {
   const [, navigate] = useLocation();
@@ -51,8 +52,8 @@ const ENV_IMAGES: Record<string, string> = {
   'Ocean': '/planet-environments/ocean.jpg',
   'Swamp': '/planet-environments/swamp.jpg',
   'Tropical': '/planet-environments/tropical.jpg',
-  'Gaseous': '/planet-environments/gas.png',
-  'Gas': '/planet-environments/gas.png',
+  'Gaseous': '/planet-environments/gas.webp',
+  'Gas': '/planet-environments/gas.webp',
   'Mountainous': '/planet-environments/mountainous.jpg',
   'Unknown': '/planet-environments/default.jpg',
 };
@@ -676,12 +677,18 @@ const PlanetDetails = ({ planet, editMode, sectors, lanes, planets }: { planet: 
 
         <div className="space-y-1">
           <Label className="text-[10px] uppercase text-primary/70">Marker URL (PNG/WebP)</Label>
-          <Input value={planet.markerImage || ''} onChange={e => updatePlanet({...planet, markerImage: e.target.value.trim() || null})} className="bg-black/60 border-primary/20 h-8 text-xs" />
+          <div className="flex gap-1.5">
+            <Input value={planet.markerImage || ''} onChange={e => updatePlanet({...planet, markerImage: e.target.value.trim() || null})} className="bg-black/60 border-primary/20 h-8 text-xs" placeholder="Image URL, or upload" />
+            <ImageUploadButton kind="marker" title="Upload marker image" onUploaded={url => updatePlanet({...planet, markerImage: url})} />
+          </div>
         </div>
 
         <div className="space-y-1">
           <Label className="text-[10px] uppercase text-primary/70">Hub Display Image URL</Label>
-          <Input value={planet.image || ''} onChange={e => updatePlanet({...planet, image: e.target.value || null})} className="bg-black/60 border-primary/20 h-8 text-xs" placeholder="Leave blank for environment default" />
+          <div className="flex gap-1.5">
+            <Input value={planet.image || ''} onChange={e => updatePlanet({...planet, image: e.target.value || null})} className="bg-black/60 border-primary/20 h-8 text-xs" placeholder="Leave blank for environment default" />
+            <ImageUploadButton kind="planet" title="Upload planet image" onUploaded={url => updatePlanet({...planet, image: url})} />
+          </div>
           {planet.image && (
             <div className="mt-1 aspect-video rounded overflow-hidden border border-primary/20">
               <img src={planet.image} className="w-full h-full object-cover opacity-80" />
@@ -691,7 +698,8 @@ const PlanetDetails = ({ planet, editMode, sectors, lanes, planets }: { planet: 
 
         <div className="space-y-1">
           <Label className="text-[10px] uppercase text-primary/70">Description</Label>
-          <textarea className="w-full min-h-[80px] p-2 rounded bg-black/60 border border-primary/20 text-xs text-foreground/80" value={planet.description} onChange={e => updatePlanet({...planet, description: e.target.value})} />
+          {/* Disabled until the description has loaded, so it can't be saved blank by mistake. */}
+          <textarea className="w-full min-h-[80px] p-2 rounded bg-black/60 border border-primary/20 text-xs text-foreground/80 disabled:opacity-50" value={planet.description ?? ''} placeholder={planet.description === undefined ? 'Loading description…' : undefined} disabled={planet.description === undefined} onChange={e => updatePlanet({...planet, description: e.target.value})} />
         </div>
 
         <SettlementsEditor planet={planet} />
@@ -755,7 +763,9 @@ const PlanetDetails = ({ planet, editMode, sectors, lanes, planets }: { planet: 
 
       <div className="space-y-2">
         <h3 className="font-display text-[10px] text-primary/60 uppercase tracking-[0.2em]">Databank Record</h3>
-        <p className="text-xs leading-relaxed text-foreground/70 italic">"{planet.description}"</p>
+        {planet.description === undefined
+          ? <p className="text-xs leading-relaxed text-foreground/40 italic animate-pulse">Retrieving record…</p>
+          : <p className="text-xs leading-relaxed text-foreground/70 italic">"{planet.description}"</p>}
       </div>
 
       {connectedLanes.length > 0 && (
@@ -1109,7 +1119,10 @@ const FleetDetails = ({ fleet, editMode }: { fleet: Fleet, editMode: boolean }) 
 
         <div className="space-y-1">
           <Label className="text-[10px] uppercase text-primary/70">Ship Image URL</Label>
-          <Input value={fleet.markerImage || ''} onChange={e => updateFleet({...fleet, markerImage: e.target.value.trim() || null})} className="bg-black/60 border-primary/20 h-8 text-xs" placeholder="e.g. /star-destroyer.png" />
+          <div className="flex gap-1.5">
+            <Input value={fleet.markerImage || ''} onChange={e => updateFleet({...fleet, markerImage: e.target.value.trim() || null})} className="bg-black/60 border-primary/20 h-8 text-xs" placeholder="Image URL, or upload" />
+            <ImageUploadButton kind="marker" title="Upload fleet marker" onUploaded={url => updateFleet({...fleet, markerImage: url})} />
+          </div>
         </div>
 
         <div className="space-y-1">

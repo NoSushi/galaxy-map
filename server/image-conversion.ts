@@ -13,8 +13,15 @@ export class ImageConversionError extends Error {
   }
 }
 
+export type WebPOptions = {
+  /** Shrink so neither side exceeds this many pixels (never enlarges). */
+  maxSize?: number;
+  /** Lossy quality 1-100 (alpha kept lossless). Omit for lossless WebP. */
+  quality?: number;
+};
+
 /** Convert raster data URLs using the ImageMagick 6-compatible CLI. */
-export async function convertImageToWebP(dataUrl: string): Promise<string> {
+export async function convertImageToWebP(dataUrl: string, options: WebPOptions = {}): Promise<string> {
   if (dataUrl.length > 12_000_000) {
     throw new ImageConversionError("Overlay image is too large", 413);
   }
@@ -51,7 +58,10 @@ export async function convertImageToWebP(dataUrl: string): Promise<string> {
       "-limit", "height", "16384",
       `${format}:${source}[0]`,
       "-auto-orient", "-strip",
-      "-define", "webp:lossless=true",
+      ...(options.maxSize ? ["-resize", `${options.maxSize}x${options.maxSize}>`] : []),
+      ...(options.quality
+        ? ["-quality", String(options.quality), "-define", "webp:alpha-quality=100", "-define", "webp:method=6"]
+        : ["-define", "webp:lossless=true"]),
       `webp:${output}`,
     ], { timeout: 30_000, killSignal: "SIGKILL", maxBuffer: 1024 * 1024 });
     const result = await readFile(output);

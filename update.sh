@@ -19,6 +19,11 @@ git fetch --prune origin main
 echo "Updating local branch..."
 git merge --ff-only origin/main
 
+echo "Preparing uploads folder..."
+# Editor uploads are stored here; the container runs as the "node" user (uid 1000).
+mkdir -p uploads
+chown 1000:1000 uploads
+
 echo "Rebuilding Docker image..."
 docker compose build
 

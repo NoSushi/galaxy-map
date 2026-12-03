@@ -2,6 +2,8 @@ import type { Express, Request, Response, NextFunction, RequestHandler } from "e
 import { type Server } from "http";
 import rateLimit from "express-rate-limit";
 import { storage } from "./storage";
+import { cachedJson, invalidateOnWrite } from "./cache";
+import { registerUploads } from "./uploads";
 import { hashPassword, verifyPassword } from "./auth";
 import { z } from "zod";
 import {
@@ -151,10 +153,19 @@ export async function registerRoutes(
 ): Promise<Server> {
   await seedDefaults();
 
+  // Any successful write clears the in-memory list cache.
+  app.use("/api", invalidateOnWrite);
+
+  registerUploads(app);
+
   // --- Planets ---
-  app.get("/api/planets", async (_req, res) => {
-    const planets = await storage.getAllPlanets();
-    res.json(planets);
+  // Planet list without descriptions (cached); full planet by id.
+  app.get("/api/planets", cachedJson("planets", () => storage.getPlanetSummaries()));
+
+  app.get("/api/planets/:id", async (req, res) => {
+    const planet = await storage.getPlanet(String(req.params.id));
+    if (!planet) return res.status(404).json({ error: "Planet not found" });
+    res.json(planet);
   });
 
   app.post("/api/planets", requireEditor("canEditPlanets"), async (req, res) => {
@@ -211,10 +222,7 @@ export async function registerRoutes(
   });
 
   // --- Sectors ---
-  app.get("/api/sectors", async (_req, res) => {
-    const sectors = await storage.getAllSectors();
-    res.json(sectors);
-  });
+  app.get("/api/sectors", cachedJson("sectors", () => storage.getAllSectors()));
 
   app.post("/api/sectors", requireEditor("canEditSectors"), async (req, res) => {
     const parsed = parseBody(insertSectorSchema, req.body);
@@ -237,10 +245,7 @@ export async function registerRoutes(
   });
 
   // --- Hyperspace Lanes ---
-  app.get("/api/lanes", async (_req, res) => {
-    const lanes = await storage.getAllLanes();
-    res.json(lanes);
-  });
+  app.get("/api/lanes", cachedJson("lanes", () => storage.getAllLanes()));
 
   app.post("/api/lanes", requireEditor("canEditLanes"), async (req, res) => {
     const parsed = parseBody(insertLaneSchema, req.body);
@@ -263,10 +268,7 @@ export async function registerRoutes(
   });
 
   // --- Fleets ---
-  app.get("/api/fleets", async (_req, res) => {
-    const fleets = await storage.getAllFleets();
-    res.json(fleets);
-  });
+  app.get("/api/fleets", cachedJson("fleets", () => storage.getAllFleets()));
 
   app.post("/api/fleets", async (req, res) => {
     const userId = req.session?.userId;
@@ -349,10 +351,7 @@ export async function registerRoutes(
   });
 
   // --- Factions ---
-  app.get("/api/factions", async (_req, res) => {
-    const factionList = await storage.getAllFactions();
-    res.json(factionList);
-  });
+  app.get("/api/factions", cachedJson("factions", () => storage.getAllFactions()));
 
   app.post("/api/factions", requireEditor("canManageFactions"), async (req, res) => {
     const { name, color } = req.body ?? {};
@@ -417,9 +416,7 @@ export async function registerRoutes(
     res.json(await applyRegionImport());
   });
 
-  app.get("/api/overlays", async (_req, res) => {
-    res.json(await storage.getAllMapOverlays());
-  });
+  app.get("/api/overlays", cachedJson("overlays", () => storage.getAllMapOverlays()));
 
   app.post("/api/overlays", requireEditor("canEditPlanets"), async (req, res) => {
     const { id, name, imageData, x, y, width, height, opacity } = req.body;

@@ -134,7 +134,7 @@ export const MapProvider = ({ children }: { children: ReactNode }) => {
   }, [planets]);
 
   // ─── Session cache helpers ────────────────────────────────────────────────
-  const CACHE_VERSION = 'v1';
+  const CACHE_VERSION = 'v2'; // v2: planet list without descriptions
   const CACHE_TTL = 5 * 60 * 1000; // 5 minutes
 
   function readCache<T>(key: string): T[] | null {
@@ -229,6 +229,26 @@ export const MapProvider = ({ children }: { children: ReactNode }) => {
       .then(user => { if (user) setCurrentUser(user); })
       .catch(() => {});
   }, []);
+
+  // The planet list doesn't include descriptions; fetch the selected planet's
+  // description on demand. This only fills in a missing field: it is not an edit
+  // (nothing is saved) and it never overwrites a description already present.
+  const selectedPlanetId = selectedPlanet?.id;
+  const selectedNeedsDescription = !!selectedPlanet && selectedPlanet.description === undefined;
+  useEffect(() => {
+    if (!selectedPlanetId || !selectedNeedsDescription) return;
+    let cancelled = false;
+    planetApi.get(selectedPlanetId)
+      .then(full => {
+        if (cancelled) return;
+        const description = full.description ?? '';
+        const fill = (p: Planet) => (p.id === selectedPlanetId && p.description === undefined ? { ...p, description } : p);
+        setPlanets(prev => prev.map(fill));
+        setSelectedPlanetState(prev => (prev ? fill(prev) : prev));
+      })
+      .catch(err => console.error('Failed to load planet description:', err));
+    return () => { cancelled = true; };
+  }, [selectedPlanetId, selectedNeedsDescription]);
 
   // When edit mode is disabled, lock all planets
   useEffect(() => {

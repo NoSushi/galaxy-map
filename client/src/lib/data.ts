@@ -14,7 +14,8 @@ export interface Planet {
   habitable: boolean;
   environment: string;
   population?: string | null;
-  description: string;
+  /** Not included in the planet list; loaded on demand when the planet is selected. */
+  description?: string;
   image?: string | null;
   markerImage?: string | null;
   isCapital?: boolean | null;

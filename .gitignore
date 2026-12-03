@@ -17,3 +17,6 @@ vite.config.ts.*
 
 # Scratch folder for source images before they are processed into client/public/images
 /images/
+
+# Editor image uploads (stored outside git; on the server they live in a mounted folder)
+/uploads/

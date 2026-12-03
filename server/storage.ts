@@ -1,4 +1,4 @@
-import { eq } from "drizzle-orm";
+import { eq, getTableColumns } from "drizzle-orm";
 import { db } from "./db";
 import {
   planets, sectors, hyperspaceLanes, fleets, factions, mapOverlays, users,
@@ -13,6 +13,7 @@ import {
 
 export interface IStorage {
   getAllPlanets(): Promise<Planet[]>;
+  getPlanetSummaries(): Promise<PlanetSummary[]>;
   getPlanet(id: string): Promise<Planet | undefined>;
   createPlanet(planet: InsertPlanet): Promise<Planet>;
   updatePlanet(id: string, planet: Partial<InsertPlanet>): Promise<Planet | undefined>;
@@ -56,9 +57,17 @@ export interface IStorage {
   deleteUser(id: string): Promise<void>;
 }
 
+// The planet list sent to every visitor leaves out the description (about half
+// the payload); the client fetches it from /api/planets/:id when needed.
+const { description: _description, ...planetSummaryColumns } = getTableColumns(planets);
+export type PlanetSummary = Omit<Planet, "description">;
+
 export class DatabaseStorage implements IStorage {
   async getAllPlanets(): Promise<Planet[]> {
     return db.select().from(planets);
+  }
+  async getPlanetSummaries(): Promise<PlanetSummary[]> {
+    return db.select(planetSummaryColumns).from(planets);
   }
   async getPlanet(id: string): Promise<Planet | undefined> {
     const [planet] = await db.select().from(planets).where(eq(planets.id, id));
